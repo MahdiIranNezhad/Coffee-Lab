@@ -6,7 +6,9 @@
   "scripts": {
     "build": "node scripts/build-bundle.cjs",
     "test": "node scripts/build-bundle.cjs && node --test tests/",
-    "audit": "node --test tests/data-audit.test.cjs"
+    "audit": "node --test tests/data-audit.test.cjs",
+    "manifest": "node scripts/update-manifest.cjs",
+    "release": "node scripts/build-bundle.cjs && node --test tests/ && node scripts/update-manifest.cjs"
   },
   "license": "UNLICENSED"
 }

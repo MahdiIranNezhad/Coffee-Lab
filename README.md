@@ -1,6 +1,8 @@
 # قهوه‌سنج — Coffee Lab (Personal Edition)
 
-> نسخهٔ آنلاین (پس از انتشار): https://<username>.github.io/coffeelab/
+> نسخهٔ آنلاین: https://mahdiirannezhad.github.io/coffee_lab/
+>
+> راهنماها: [انتشار و میزبانی](docs/DEPLOYMENT.md) · [نگهداری و توسعه](docs/MAINTENANCE.md) · [ساختار داده](docs/DATA_SCHEMA.md) · [تاریخچهٔ نسخه‌ها](CHANGELOG.md)
 
 ابزار شخصی و آفلاین برای کشف ذائقهٔ قهوه، مقایسهٔ دانه‌های **عربیکا و روبوستای** رایج و قابل‌دسترس در ایران، ساخت ترکیب‌های اختصاصی، و گرفتن **لیست خرید** با نام‌ها و مشخصات کافی برای خرید از فروشگاه محلی. رابط کاملاً فارسی و راست‌به‌چپ است.
 
@@ -95,7 +97,7 @@ npm test
 ## ورود/خروج و به‌روزرسانی کاتالوگ
 
 - **ورود فایل:** تنظیمات و داده ← «وارد کردن فایل کاتالوگ». قبل از اعمال، پیش‌نمایش (جدید/تغییر/حذف‌شده، خطاها، چک‌سام SHA-256) نمایش داده می‌شود. رکوردهایی که در فایل جدید نیستند به‌طور پیش‌فرض «بازنشسته» می‌شوند، نه حذف. دادهٔ شخصی هرگز تغییر نمی‌کند. «بازگشت به کاتالوگ قبلی» همیشه در دسترس است.
-- **به‌روزرسانی آنلاین (اختیاری):** نشانی یک مانیفست (نمونه: `updates/manifest.json`) را وارد و «بررسی به‌روزرسانی» را بزنید. فقط با کلیک شما درخواست شبکه ارسال می‌شود.
+- **به‌روزرسانی آنلاین (اختیاری):** نشانی مانیفست `https://mahdiirannezhad.github.io/coffee_lab/updates/manifest.json` را وارد و «بررسی به‌روزرسانی» را بزنید. فقط با کلیک شما درخواست شبکه ارسال می‌شود. روش انتشار کاتالوگ جدید در [docs/MAINTENANCE.md](docs/MAINTENANCE.md) آمده است.
   - میزبان باید هدر `Access-Control-Allow-Origin: *` بفرستد، چون صفحهٔ `file://` مبدأ ندارد. GitHub Pages این هدر را می‌فرستد؛ بسیاری از سرورها نه.
   - اگر خطای CORS/شبکه دیدید: فایل را دستی دانلود و از «وارد کردن فایل» استفاده کنید.
   - فیلد `checksum` (SHA-256 هگز) اختیاری است و فقط سلامت فایل را می‌سنجد، **نه اصالت منبع** را (امضای رمزنگاری پیاده نشده است).
@@ -112,11 +114,12 @@ js/ui/                   نماها: dashboard, explorer, profile-editor, quiz, 
                          encyclopedia, equipment, shopping-list, collection, settings, components, illustrations
 js/app.js                پوسته: وضعیت، ذخیره، مسیریابی hash، رویدادها، دیالوگ‌ها
 data/                    JSON منبع + گزارش پوشش
-docs/DATA_SCHEMA.md      ساختار داده
+docs/                    DATA_SCHEMA (ساختار داده)، DEPLOYMENT (انتشار)، MAINTENANCE (نگهداری)
 assets/fonts/            Vazirmatn (مجوز OFL در OFL.txt)
 scripts/build-bundle.cjs ساخت بستهٔ داده
 tests/                   آزمون‌های خودکار
-updates/manifest.json    نمونهٔ مانیفست به‌روزرسانی
+updates/manifest.json    مانیفست به‌روزرسانی کاتالوگ (با npm run manifest ساخته می‌شود)
+scripts/update-manifest.cjs  ساخت مانیفست از روی data/catalog.json
 ```
 
 ## حریم خصوصی

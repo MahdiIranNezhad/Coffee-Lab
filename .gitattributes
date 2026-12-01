@@ -1,0 +1,4 @@
+# Keep text files with LF in the repository and on disk, so the catalog checksum is stable.
+* text=auto eol=lf
+*.woff2 binary
+*.zip binary

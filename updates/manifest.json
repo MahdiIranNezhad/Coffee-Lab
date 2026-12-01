@@ -1,8 +1,8 @@
 {
-  "catalogVersion": "2026.11.27-1",
-  "publishedAt": "2026-11-27",
-  "source": "Coffee Lab — example manifest (edit catalogUrl to your own hosted catalog.json)",
-  "summary": "نمونهٔ مانیفست. برای استفاده، catalog.json را روی میزبانی با هدر CORS (Access-Control-Allow-Origin: *) قرار دهید و catalogUrl را تغییر دهید.",
-  "catalogUrl": "https://example.com/coffee-lab/catalog.json",
-  "checksum": null
+  "catalogVersion": "2026.11.28-1",
+  "publishedAt": "2026-12-02",
+  "source": "Coffee Lab — GitHub Pages",
+  "summary": "کاتالوگ رسمی Coffee Lab روی GitHub Pages.",
+  "catalogUrl": "https://mahdiirannezhad.github.io/coffee_lab/data/catalog.json",
+  "checksum": "dd44d94f6130870fcdb13fcde72b7c3faeaae64a984b31fd5e8d793b4491eb04"
 }
