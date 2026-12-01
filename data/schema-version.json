@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "storageKey": "coffeeLab.personal.v1",
+  "notes": "Increment schemaVersion only for breaking data-shape changes; add a migration in js/core/storage.js."
+}

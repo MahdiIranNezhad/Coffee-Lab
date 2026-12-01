@@ -1,0 +1,5 @@
+dist/
+.claude/
+CoffeeLab_AI_Agent_Build_Spec.md
+IMPLEMENTATION_REPORT.md
+node_modules/

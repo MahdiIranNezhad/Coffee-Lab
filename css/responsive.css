@@ -1,0 +1,57 @@
+/* Coffee Lab — responsive reflow (not just shrinking) */
+@media (max-width: 1180px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split-blend { grid-template-columns: minmax(0, 1fr); }
+  .why-cols { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 960px) {
+  :root { --nav-w: 0px; }
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .sidebar { display: none; }
+  .main { padding: 16px 14px 96px; }
+  .bottom-nav {
+    display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; justify-content: space-around;
+    background: rgba(20,14,11,.97); border-top: 1px solid var(--line-strong); padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+    backdrop-filter: blur(8px);
+  }
+  .bottom-nav a, .bottom-nav button {
+    flex: 1; display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 6px 2px; color: var(--text-3);
+    text-decoration: none; font-size: .68rem; font-weight: 600; background: none; border: 0; font-family: inherit; cursor: pointer; border-radius: 8px;
+  }
+  .bottom-nav svg { width: 22px; height: 22px; }
+  .bottom-nav [aria-current='page'] { color: var(--amber); }
+  .mobile-drawer { position: fixed; inset: auto 0 64px 0; z-index: 49; background: #1b1410; border-top: 1px solid var(--line-strong); padding: 10px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; box-shadow: var(--shadow); }
+  .mobile-drawer[hidden] { display: none; }
+  .mobile-drawer a { padding: 10px 12px; border-radius: 10px; background: var(--surface-2); color: var(--text); text-decoration: none; font-weight: 600; display: flex; gap: 8px; align-items: center; }
+  .mobile-drawer a svg { width: 18px; height: 18px; }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  /* mobile: filters become a toggled panel with its own scroll */
+  .filter-toggle, .filter-close { display: inline-flex; }
+  .filter-scroll { display: none; position: fixed; inset: 12px 12px 76px 12px; top: 12px; max-height: none; z-index: 45; box-shadow: var(--shadow); }
+  .filter-scroll.is-open { display: block; }
+  .sticky { position: static; }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wheel-wrap { grid-template-columns: minmax(0, 1fr); }
+  .toast-region { bottom: 80px; left: 12px; right: 12px; }
+}
+
+@media (max-width: 640px) {
+  html { font-size: 14.5px; }
+  h1 { font-size: 1.5rem; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: minmax(0, 1fr); }
+  .score-row { grid-template-columns: minmax(0, 1fr); }
+  .scale-row, .scale-axis { grid-template-columns: 96px minmax(0, 1fr); }
+  .scale-row .val { grid-column: 2; }
+  .scale-axis > :last-child { display: none; }
+  .comp { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .comp .pct { grid-column: 1 / -1; }
+  .kv { grid-template-columns: minmax(0, 1fr); }
+  .kv dt { margin-top: 6px; }
+  .pref-row { grid-template-columns: minmax(0, 1fr); }
+  .pref-row .sliders { grid-template-columns: minmax(0, 1fr); }
+  .card-hero { padding: 20px; }
+  .card { padding: 14px; }
+  table.data { display: block; overflow-x: auto; }
+  .seg button { padding: 5px 8px; }
+}

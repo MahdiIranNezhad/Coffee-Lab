@@ -1,0 +1,949 @@
+{
+  "metadata": {
+    "title": "مرجع جامع دانه‌های قهوه عربیکا و روبوستا و ترکیب‌های رایج در بازار ایران",
+    "version": "3.0",
+    "scale_note": "امتیازات حسی در مقیاس ۱ (بسیار کم) تا ۵ (بسیار زیاد) هستند.",
+    "total_beans": 23,
+    "total_blends": 5
+  },
+  "beans": [
+    {
+      "id": 1,
+      "type": "عربیکا (Arabica)",
+      "name": "برزیل سانتوس (Brazil Santos)",
+      "origin": "برزیل (منطقه سائوپائولو و میناس گرایس)",
+      "specifications": "بسیار پرمصرف در ایران؛ طعم ملایم و متعادل با نت‌های شکلاتی، آجیلی و کاراملی، اسیدیته پایین، بادی متوسط رو به بالا و کافئین ملایم.",
+      "recommended_roast": "مدیوم تا مدیوم-دارک (Medium to Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "فرنچ‌پرس",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "پالپد نچرال (Pulped Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 2,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 4,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات شیری",
+        "فندق",
+        "کارامل",
+        "بادام بو داده"
+      ],
+      "altitude": "800 - 1200m",
+      "varietals": [
+        "بوربون (Bourbon)",
+        "کاتوای (Catuai)",
+        "موندو نوو (Mundo Novo)"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 2,
+      "type": "عربیکا (Arabica)",
+      "name": "کلمبیا سوپریمو (Colombia Supremo)",
+      "origin": "کلمبیا (مناطق اوئیلا، آنتیوکیا و نارینیو)",
+      "specifications": "دانه درشت و یکدست؛ طعم کلاسیک و محبوب با نت‌های کارامل، شکلات، شکر قهوه‌ای و اسیدیته میوه‌ای متعادل، بادی متوسط و عطری دلپذیر.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "V60",
+        "کمکس",
+        "فرنچ‌پرس",
+        "موکاپات"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "کارامل",
+        "شکلات",
+        "سیب قرمز",
+        "شکر قهوه‌ای"
+      ],
+      "altitude": "1400 - 1800m",
+      "varietals": [
+        "کاتورا (Caturra)",
+        "کاستیلو (Castillo)",
+        "تیپیکا (Typica)"
+      ],
+      "degassing_days": "7 - 14 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 3,
+      "type": "عربیکا (Arabica)",
+      "name": "کلمبیا اکسلزو (Colombia Excelso)",
+      "origin": "کلمبیا",
+      "specifications": "اندکی کوچک‌تر از سوپریمو ولی با پروفایل طعمی بسیار نزدیک؛ شیرینی کاراملی، نت‌های مرکباتی ملایم و مناسب برای تک‌خاستگاه و ترکیب.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "فرنچ‌پرس",
+        "قهوه‌ساز فیلتری"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "کارامل",
+        "پرتقال ملایم",
+        "شکلات",
+        "آجیل"
+      ],
+      "altitude": "1300 - 1700m",
+      "varietals": [
+        "کاتورا (Caturra)",
+        "کلمبیا (Colombia)",
+        "تیپیکا (Typica)"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 4,
+      "type": "عربیکا (Arabica)",
+      "name": "اتیوپی یرگاچف (Ethiopia Yirgacheffe)",
+      "origin": "اتیوپی (منطقه گدئو / یرگاچف)",
+      "specifications": "بسیار معطر و محبوب در قهوه‌های دمی ایران؛ نت‌های گلی (یاس)، مرکبات (لیمو و ترنج) و میوه‌های هسته‌دار با اسیدیته درخشان و بادی سبک.",
+      "recommended_roast": "لایت تا مدیوم-لایت (Light to Medium-Light)",
+      "brewing_methods": [
+        "V60",
+        "کمکس",
+        "ایروپرس",
+        "کلد برو"
+      ],
+      "processing": [
+        "شسته (Washed)",
+        "طبیعی (Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 5,
+        "sweetness": 4,
+        "bitterness": 1,
+        "body": 2,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "گل یاس",
+        "لیمو ترش",
+        "ترنج (برگاموت)",
+        "هلو"
+      ],
+      "altitude": "1750 - 2200m",
+      "varietals": [
+        "هیرلوم بومی اتیوپی (Ethiopian Heirloom)"
+      ],
+      "degassing_days": "10 - 15 روز",
+      "milk_pairing": false
+    },
+    {
+      "id": 5,
+      "type": "عربیکا (Arabica)",
+      "name": "اتیوپی سیدامو (Ethiopia Sidamo)",
+      "origin": "اتیوپی (منطقه سیداما)",
+      "specifications": "طعم میوه‌ای و توتی (به‌ویژه در فرآوری طبیعی)، شیرینی بالا، اسیدیته متعادل‌تر نسبت به یرگاچف و عطری پیچیده.",
+      "recommended_roast": "لایت تا مدیوم (Light to Medium)",
+      "brewing_methods": [
+        "V60",
+        "کمکس",
+        "ایروپرس",
+        "اسپرسو مدرن"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 4,
+        "sweetness": 5,
+        "bitterness": 1,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "توت‌فرنگی",
+        "بلوبری",
+        "شکلات شیری",
+        "مرکبات"
+      ],
+      "altitude": "1600 - 2100m",
+      "varietals": [
+        "هیرلوم بومی اتیوپی (Ethiopian Heirloom)"
+      ],
+      "degassing_days": "10 - 14 روز",
+      "milk_pairing": false
+    },
+    {
+      "id": 6,
+      "type": "عربیکا (Arabica)",
+      "name": "اتیوپی هرار (Ethiopia Harrar)",
+      "origin": "اتیوپی (منطقه شرقی هرار)",
+      "specifications": "فرآوری خشک سنتی؛ طعم وحشی، ادویه‌ای، شکلات تلخ و میوه‌های خشک (توت و زردآلو) با بادی سنگین‌تر نسبت به سایر دانه‌های اتیوپی.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "فرنچ‌پرس",
+        "V60"
+      ],
+      "processing": [
+        "طبیعی (Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 4,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "بلوبری خشک",
+        "شکلات تلخ",
+        "هل و ادویه",
+        "زردآلو"
+      ],
+      "altitude": "1500 - 2100m",
+      "varietals": [
+        "هیرلوم هرار (Harrar Heirloom)"
+      ],
+      "degassing_days": "10 - 14 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 7,
+      "type": "عربیکا (Arabica)",
+      "name": "اتیوپی گوجی (Ethiopia Guji)",
+      "origin": "اتیوپی (منطقه گوجی)",
+      "specifications": "بسیار محبوب در رستری‌های تخصصی ایران؛ طعم میوه‌های استوایی، توت‌فرنگی، شکلات و عطر گلی قوی.",
+      "recommended_roast": "لایت تا مدیوم-لایت (Light to Medium-Light)",
+      "brewing_methods": [
+        "V60",
+        "کمکس",
+        "ایروپرس",
+        "کلد برو"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "شسته (Washed)",
+        "عسلی (Honey)"
+      ],
+      "sensory_scores": {
+        "acidity": 4,
+        "sweetness": 5,
+        "bitterness": 1,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "میوه‌های استوایی",
+        "توت‌فرنگی",
+        "شکلات",
+        "شکوفه پرتقال"
+      ],
+      "altitude": "1800 - 2200m",
+      "varietals": [
+        "هیرلوم بومی اتیوپی (Ethiopian Heirloom)"
+      ],
+      "degassing_days": "10 - 15 روز",
+      "milk_pairing": false
+    },
+    {
+      "id": 8,
+      "type": "عربیکا (Arabica)",
+      "name": "کنیا AA (Kenya AA)",
+      "origin": "کنیا (دامنه‌های کوه کنیا و نیری)",
+      "specifications": "درشت‌ترین گرید دانه کنیا؛ اسیدیته بسیار بالا و درخشان، نت‌های انگور فرنگی سیاه، گریپ‌فروت و توت‌ها با بادی غنی.",
+      "recommended_roast": "لایت تا مدیوم-لایت (Light to Medium-Light)",
+      "brewing_methods": [
+        "V60",
+        "کمکس",
+        "ایروپرس"
+      ],
+      "processing": [
+        "شسته مضاعف (Double Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 5,
+        "sweetness": 4,
+        "bitterness": 1,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "انگور فرنگی سیاه",
+        "گریپ‌فروت",
+        "تمشک",
+        "نیشکر"
+      ],
+      "altitude": "1700 - 2100m",
+      "varietals": [
+        "SL28",
+        "SL34",
+        "روئیرو ۱۱ (Ruiru 11)"
+      ],
+      "degassing_days": "10 - 15 روز",
+      "milk_pairing": false
+    },
+    {
+      "id": 9,
+      "type": "عربیکا (Arabica)",
+      "name": "گواتمالا آنتیگوا (Guatemala Antigua)",
+      "origin": "گواتمالا (دره آتشفشانی آنتیگوا)",
+      "specifications": "کشت در خاک آتشفشانی؛ طعم پیچیده و مخملی با نت‌های کاکائو، ادویه، کارامل و اسیدیته متعادل.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "V60",
+        "کمکس",
+        "فرنچ‌پرس"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 4,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "کاکائو",
+        "دارچین و ادویه",
+        "کارامل",
+        "سیب سرخ"
+      ],
+      "altitude": "1500 - 1700m",
+      "varietals": [
+        "بوربون (Bourbon)",
+        "کاتورا (Caturra)",
+        "کاتوای (Catuai)"
+      ],
+      "degassing_days": "7 - 14 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 10,
+      "type": "عربیکا (Arabica)",
+      "name": "کاستاریکا تارازو (Costa Rica Tarrazu)",
+      "origin": "کاستاریکا (منطقه تارازو)",
+      "specifications": "بسیار تمیز و شفاف؛ شیرینی عسلی و شکر قهوه‌ای، نت‌های مرکبات و سیب سبز با بادی متوسط.",
+      "recommended_roast": "لایت تا مدیوم (Light to Medium)",
+      "brewing_methods": [
+        "V60",
+        "کمکس",
+        "ایروپرس",
+        "اسپرسو"
+      ],
+      "processing": [
+        "عسلی (Honey)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 4,
+        "sweetness": 4,
+        "bitterness": 1,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "عسل",
+        "شکر قهوه‌ای",
+        "سیب سبز",
+        "نارنگی"
+      ],
+      "altitude": "1500 - 1900m",
+      "varietals": [
+        "کاتورا (Caturra)",
+        "کاتوای (Catuai)"
+      ],
+      "degassing_days": "7 - 14 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 11,
+      "type": "عربیکا (Arabica)",
+      "name": "پرو (Peru SHB / Grade 1)",
+      "origin": "پرو (مناطق چانچامایو و کاخامارکا)",
+      "specifications": "ملایم، شیرین و بدون تیزی آزاردهنده؛ نت‌های شکلات شیری، آجیل، وانیل و اسیدیته ملایم؛ بسیار خوش‌خوراک.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "فرنچ‌پرس",
+        "موکاپات",
+        "قهوه‌ساز فیلتری"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 2,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات شیری",
+        "وانیل",
+        "بادام",
+        "کارامل ملایم"
+      ],
+      "altitude": "1400 - 1800m",
+      "varietals": [
+        "تیپیکا (Typica)",
+        "کاتورا (Caturra)",
+        "بوربون (Bourbon)"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 12,
+      "type": "عربیکا (Arabica)",
+      "name": "نیکاراگوئه ماراگوژیپ / جینوتگا (Nicaragua)",
+      "origin": "نیکاراگوئه (مناطق جینوتگا و ماتاگالپا)",
+      "specifications": "شیرینی متعادل، نت‌های شکلات، میوه‌های ملایم و آجیل با بادی متوسط و اسیدیته دلپذیر.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "V60",
+        "فرنچ‌پرس",
+        "موکاپات"
+      ],
+      "processing": [
+        "شسته (Washed)",
+        "عسلی (Honey)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات",
+        "گردو",
+        "آلو",
+        "کارامل"
+      ],
+      "altitude": "1200 - 1600m",
+      "varietals": [
+        "کاتورا (Caturra)",
+        "ماراگوژیپ (Maragogipe)",
+        "کاتوای (Catuai)"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 13,
+      "type": "عربیکا (Arabica)",
+      "name": "هندوراس SHG (Honduras Strictly High Grown)",
+      "origin": "هندوراس (مناطق کوپان و مارکالا)",
+      "specifications": "بسیار رایج در رستری‌های ایرانی به عنوان دانه خوش‌قیمت و باکیفیت؛ نت‌های کارامل، شکلات، میوه‌های هسته‌دار و بادی نرم.",
+      "recommended_roast": "مدیوم (Medium)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "فرنچ‌پرس",
+        "V60"
+      ],
+      "processing": [
+        "شسته (Washed)",
+        "عسلی (Honey)"
+      ],
+      "sensory_scores": {
+        "acidity": 3,
+        "sweetness": 4,
+        "bitterness": 2,
+        "body": 3,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "کارامل",
+        "شکلات شیری",
+        "هلو",
+        "فندق"
+      ],
+      "altitude": "1350 - 1700m",
+      "varietals": [
+        "کاتوای (Catuai)",
+        "کاتورا (Caturra)",
+        "پاکاس (Pacas)"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 14,
+      "type": "عربیکا (Arabica)",
+      "name": "اندونزی سوماترا ماندهلینگ (Sumatra Mandheling)",
+      "origin": "اندونزی (جزیره سوماترا)",
+      "specifications": "فرآوری پوست‌کنی مرطوب (Wet-Hulled)؛ بادی بسیار سنگین و خامه‌ای، اسیدیته بسیار کم، نت‌های خاکی، چوبی، گیاهی و شکلات تلخ.",
+      "recommended_roast": "مدیوم-دارک تا دارک (Medium-Dark to Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "فرنچ‌پرس",
+        "موکاپات"
+      ],
+      "processing": [
+        "پوست‌کنی مرطوب (Wet-Hulled / Giling Basah)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 3,
+        "bitterness": 3,
+        "body": 5,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات تلخ",
+        "خاک باران‌خورده",
+        "چوب سدر",
+        "ادویه"
+      ],
+      "altitude": "1100 - 1600m",
+      "varietals": [
+        "تیپیکا (Typica)",
+        "کاتیمور (Catimor)"
+      ],
+      "degassing_days": "7 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 15,
+      "type": "عربیکا (Arabica)",
+      "name": "اندونزی سولاوسی توراجا (Sulawesi Toraja)",
+      "origin": "اندونزی (جزیره سولاوسی)",
+      "specifications": "بادی سنگین و مخملی، اسیدیته کم تا متوسط، طعم شکلات تلخ، ادویه و میوه‌های تیره با پس‌مزه طولانی.",
+      "recommended_roast": "مدیوم تا مدیوم-دارک (Medium to Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "فرنچ‌پرس",
+        "موکاپات"
+      ],
+      "processing": [
+        "پوست‌کنی مرطوب (Wet-Hulled)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 2,
+        "sweetness": 3,
+        "bitterness": 3,
+        "body": 5,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات تلخ",
+        "میوه‌های تیره",
+        "ادویه گرم",
+        "کارامل سوخته"
+      ],
+      "altitude": "1400 - 1800m",
+      "varietals": [
+        "تیپیکا (Typica)",
+        "S795"
+      ],
+      "degassing_days": "7 - 12 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 16,
+      "type": "عربیکا (Arabica)",
+      "name": "هند پلنتیشن A (India Plantation A)",
+      "origin": "هند (مناطق کارناتاکا و کرالا)",
+      "specifications": "عربیکای شسته هند؛ اسیدیته کم، بادی خوب، نت‌های ادویه‌ای، شکلات و آجیل؛ گزینه‌ای اقتصادی و عالی برای اسپرسو و ترکیب‌ها.",
+      "recommended_roast": "مدیوم تا مدیوم-دارک (Medium to Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک",
+        "فرنچ‌پرس"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 2,
+        "sweetness": 3,
+        "bitterness": 3,
+        "body": 4,
+        "caffeine": 2
+      },
+      "flavor_notes": [
+        "شکلات",
+        "ادویه ملایم",
+        "بادام هندی",
+        "نان تست"
+      ],
+      "altitude": "1000 - 1500m",
+      "varietals": [
+        "S795",
+        "کنت (Kent)",
+        "سلکشن ۹ (Selection 9)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 17,
+      "type": "روبوستا (Robusta)",
+      "name": "ویتنام گرید ۱ / اسکرین ۱۸ (Vietnam Grade 1 / Screen 18)",
+      "origin": "ویتنام (مناطق مرتفع مرکزی / داک لاک)",
+      "specifications": "پرمصرف‌ترین روبوستای بازار ایران؛ کافئین بسیار بالا، تلخی غالب، بادی سنگین و کرمای فراوان در اسپرسو با نت‌های شکلات تلخ و چوب.",
+      "recommended_roast": "مدیوم-دارک تا دارک (Medium-Dark to Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 1,
+        "bitterness": 5,
+        "body": 5,
+        "caffeine": 5
+      },
+      "flavor_notes": [
+        "کاکائو تلخ",
+        "چوب",
+        "بادام‌زمینی بو داده",
+        "دودی ملایم"
+      ],
+      "altitude": "500 - 800m",
+      "varietals": [
+        "کانفورا (Coffea Canephora)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 18,
+      "type": "روبوستا (Robusta)",
+      "name": "هند چری AA / AB (India Cherry AA / AB)",
+      "origin": "هند (منطقه کرناتاکا و وایاناد)",
+      "specifications": "روبوستای فرآوری خشک با کیفیت بالا و بسیار محبوب در ایران؛ تلخی متعادل‌تر نسبت به ویتنام، نت‌های شکلات تلخ، آجیل و کرمای غلیظ.",
+      "recommended_roast": "مدیوم-دارک تا دارک (Medium-Dark to Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 2,
+        "bitterness": 4,
+        "body": 5,
+        "caffeine": 4
+      },
+      "flavor_notes": [
+        "شکلات تلخ",
+        "فندق",
+        "غلات بو داده",
+        "ادویه"
+      ],
+      "altitude": "600 - 1000m",
+      "varietals": [
+        "کانفورا (Coffea Canephora)",
+        "پرودنیا (Peridenia)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 19,
+      "type": "روبوستا (Robusta)",
+      "name": "هند پی‌بی / پی‌بری (India Robusta PB / Peaberry)",
+      "origin": "هند",
+      "specifications": "دانه‌های تک‌هسته‌ای و گرد؛ غلظت و کافئین بسیار بالا، طعم قوی و متمرکز و بسیار پرطرفدار بین علاقه‌مندان به قهوه‌های سنگین در ایران.",
+      "recommended_roast": "مدیوم-دارک تا دارک (Medium-Dark to Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 2,
+        "bitterness": 5,
+        "body": 5,
+        "caffeine": 5
+      },
+      "flavor_notes": [
+        "کاکائو تیره",
+        "فلفل سیاه",
+        "آجیل بو داده",
+        "چوب"
+      ],
+      "altitude": "600 - 1000m",
+      "varietals": [
+        "کانفورا پی‌بری (Canephora Peaberry)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 20,
+      "type": "روبوستا (Robusta)",
+      "name": "هند کاپی رویال (India Kaapi Royale)",
+      "origin": "هند (منطقه بابابودانگیری و چیکماگالور)",
+      "specifications": "جزو باکیفیت‌ترین روبوستاهای شسته جهان؛ بادی بسیار غنی، تلخی تمیز و کنترل‌شده، نت‌های شکلات تیره و ادویه بدون طعم خاکی آزاردهنده.",
+      "recommended_roast": "مدیوم تا مدیوم-دارک (Medium to Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "فرنچ‌پرس"
+      ],
+      "processing": [
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 2,
+        "sweetness": 2,
+        "bitterness": 4,
+        "body": 5,
+        "caffeine": 4
+      },
+      "flavor_notes": [
+        "شکلات تیره",
+        "ادویه گرم",
+        "بادام تلخ",
+        "ملاس"
+      ],
+      "altitude": "700 - 1100m",
+      "varietals": [
+        "کانفورا شسته (Washed Canephora)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 21,
+      "type": "روبوستا (Robusta)",
+      "name": "اندونزی جاوا (Indonesia Java Robusta)",
+      "origin": "اندونزی (جزیره جاوا)",
+      "specifications": "معروف و شناخته‌شده در ایران؛ نت‌های خاکی، دودی، چوبی و آجیلی با بادی بسیار سنگین، کافئین بالا و کرمای پایدار.",
+      "recommended_roast": "مدیوم-دارک تا دارک (Medium-Dark to Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "شسته (Washed)",
+        "طبیعی (Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 1,
+        "bitterness": 5,
+        "body": 5,
+        "caffeine": 5
+      },
+      "flavor_notes": [
+        "دودی",
+        "خاکی",
+        "آجیل بو داده",
+        "کاکائو تلخ"
+      ],
+      "altitude": "400 - 900m",
+      "varietals": [
+        "کانفورا (Coffea Canephora)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 22,
+      "type": "روبوستا (Robusta)",
+      "name": "اوگاندا اسکرین ۱۸ / ۱۵ (Uganda Robusta)",
+      "origin": "اوگاندا (حوضه دریاچه ویکتوریا)",
+      "specifications": "بسیار رایج در ترکیب‌های اسپرسوی ایران؛ شیرینی طبیعی بیشتر نسبت به روبوستای ویتنام، نت‌های کاکائو، شکر قهوه‌ای و بادی قوی.",
+      "recommended_roast": "مدیوم-دارک (Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)",
+        "شسته (Washed)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 3,
+        "bitterness": 4,
+        "body": 5,
+        "caffeine": 4
+      },
+      "flavor_notes": [
+        "کاکائو",
+        "شکر قهوه‌ای",
+        "فندق",
+        "نان بو داده"
+      ],
+      "altitude": "900 - 1200m",
+      "varietals": [
+        "نگاندا (Nganda)",
+        "ارکتا (Erecta)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    },
+    {
+      "id": 23,
+      "type": "روبوستا (Robusta)",
+      "name": "برزیل کونیلون (Brazil Conilon)",
+      "origin": "برزیل (ایالت اسپیریتو سانتو)",
+      "specifications": "روبوستای برزیلی با تلخی ملایم‌تر و کافئین کمی پایین‌تر نسبت به نمونه‌های آسیایی؛ نت‌های آجیلی و شکلاتی و مناسب برای ترکیب با عربیکا.",
+      "recommended_roast": "مدیوم تا مدیوم-دارک (Medium to Medium-Dark)",
+      "brewing_methods": [
+        "اسپرسو",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "processing": [
+        "طبیعی (Natural)"
+      ],
+      "sensory_scores": {
+        "acidity": 1,
+        "sweetness": 2,
+        "bitterness": 3,
+        "body": 4,
+        "caffeine": 4
+      },
+      "flavor_notes": [
+        "بادام‌زمینی",
+        "شکلات",
+        "غلات",
+        "کارامل ملایم"
+      ],
+      "altitude": "200 - 600m",
+      "varietals": [
+        "کونیلون (Conilon)"
+      ],
+      "degassing_days": "5 - 10 روز",
+      "milk_pairing": true
+    }
+  ],
+  "popular_iran_blends": [
+    {
+      "blend_name": "۱۰۰٪ عربیکا (100% Arabica Blend)",
+      "ratio": "۱۰۰٪ عربیکا / ۰٪ روبوستا",
+      "suggested_origins": [
+        "برزیل سانتوس (۶۰٪)",
+        "کلمبیا سوپریمو (۲۵٪)",
+        "اتیوپی سیدامو (۱۵٪)"
+      ],
+      "profile": "عطر و طعم پیچیده، شیرینی و اسیدیته متعادل، کافئین ملایم و کرمای ظریف.",
+      "best_for": [
+        "اسپرسو تخصصی",
+        "آمریکانو",
+        "کورتادو",
+        "فلت وایت"
+      ],
+      "milk_pairing": true
+    },
+    {
+      "blend_name": "ترکیب ۷۰/۳۰ (70% Arabica / 30% Robusta)",
+      "ratio": "۷۰٪ عربیکا / ۳۰٪ روبوستا",
+      "suggested_origins": [
+        "برزیل سانتوس (۴۰٪)",
+        "کلمبیا یا هندوراس (۳۰٪)",
+        "هند چری یا کاپی رویال (۳۰٪)"
+      ],
+      "profile": "محبوب‌ترین ترکیب کافه‌ای در ایران؛ تعادل عالی بین عطر عربیکا و کرما و کافئین روبوستا.",
+      "best_for": [
+        "اسپرسو",
+        "لاته",
+        "کاپوچینو",
+        "موکاپات"
+      ],
+      "milk_pairing": true
+    },
+    {
+      "blend_name": "ترکیب ۵۰/۵۰ (50% Arabica / 50% Robusta)",
+      "ratio": "۵۰٪ عربیکا / ۵۰٪ روبوستا",
+      "suggested_origins": [
+        "برزیل سانتوس (۵۰٪)",
+        "اوگاندا یا هند چری (۵۰٪)"
+      ],
+      "profile": "ترکیب کلاسیک و همه‌پسند برای مصرف خانگی و کافه؛ تلخی و شیرینی متعادل با کرمای ضخیم.",
+      "best_for": [
+        "اسپرسو",
+        "نوشیدنی‌های بر پایه شیر",
+        "موکاپات"
+      ],
+      "milk_pairing": true
+    },
+    {
+      "blend_name": "ترکیب ۳۰/۷۰ (30% Arabica / 70% Robusta)",
+      "ratio": "۳۰٪ عربیکا / ۷۰٪ روبوستا",
+      "suggested_origins": [
+        "برزیل سانتوس یا هند پلنتیشن (۳۰٪)",
+        "ویتنام گرید ۱ (۴۰٪)",
+        "هند چری (۳۰٪)"
+      ],
+      "profile": "بسیار پرطرفدار در بازار ایران برای طرفداران قهوه سنگین؛ کافئین بالا، تلخی غالب و کرمای بسیار زیاد.",
+      "best_for": [
+        "اسپرسو پرکافئین",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "milk_pairing": true
+    },
+    {
+      "blend_name": "۱۰۰٪ روبوستا (100% Robusta Blend)",
+      "ratio": "۰٪ عربیکا / ۱۰۰٪ روبوستا",
+      "suggested_origins": [
+        "ویتنام گرید ۱ (۵۰٪)",
+        "هند پی‌بی (۳۰٪)",
+        "اندونزی جاوا (۲۰٪)"
+      ],
+      "profile": "حداکثر کافئین، بادی بسیار سنگین، تلخی بالا و اقتصادی‌ترین گزینه بازار.",
+      "best_for": [
+        "اسپرسو صبحگاهی پرکافئین",
+        "موکاپات",
+        "قهوه ترک"
+      ],
+      "milk_pairing": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "coffee-lab-personal",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Coffee Lab — offline-first Persian coffee taste profiling, discovery and blend studio. Open index.html directly; Node is only needed for the build/test scripts.",
+  "scripts": {
+    "build": "node scripts/build-bundle.cjs",
+    "test": "node scripts/build-bundle.cjs && node --test tests/",
+    "audit": "node --test tests/data-audit.test.cjs"
+  },
+  "license": "UNLICENSED"
+}

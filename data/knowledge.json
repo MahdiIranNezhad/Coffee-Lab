@@ -1,0 +1,336 @@
+{
+  "knowledgeVersion": "1.0.0",
+  "defaults": { "form": "roasted", "method": "espresso-semi" },
+  "enums": {
+    "form": ["roasted", "green"],
+    "recordType": ["single-origin", "blend", "brand-lead", "reference"],
+    "categoryGroup": ["single-origin-arabica", "single-origin-robusta", "rare-premium", "experimental", "decaf", "flavored", "espresso-blend", "commercial-blend", "green-reference"],
+    "species": ["arabica", "robusta"],
+    "roastLevel": ["light", "medium-light", "medium", "medium-dark", "dark"],
+    "process": ["washed", "natural", "honey", "anaerobic", "wet-hulled", "carbonic-maceration", "decaf", "other"],
+    "availabilityStatus": ["easy-access", "limited", "online-listed", "not-verified", "reference-only"],
+    "accessMode": ["physical-isfahan", "online-isfahan", "online-national"],
+    "valueLevel": ["economical", "mid-range", "expensive", "very-expensive", "unknown"],
+    "evidenceType": ["vendor-claimed", "manufacturer-claimed", "independent-source", "model-estimate", "general-reference", "user-entered", "unknown"],
+    "familyCompleteness": ["unknown", "partial", "complete"],
+    "dataStatus": ["vendor-detailed", "vendor-basic", "brand-lead", "reference", "user-entered"],
+    "commercialType": ["specialty", "premium-commercial", "commercial", "unknown"],
+    "sourceType": ["vendor-product-page", "vendor-site", "manufacturer-page", "marketplace-listing", "independent-article", "map-listing", "social-profile"],
+    "caffeineRelative": ["low", "medium", "high", "very-high"],
+    "flavorFamily": ["floral", "citrus", "berry", "stone-fruit", "tropical", "dried-fruit", "sweet-caramel", "nutty", "cocoa", "spice", "roasted-smoky", "green-herbal", "earthy-woody", "tea-wine", "fermented", "grain-bread", "savory-umami", "unusual-defect"],
+    "sensory": ["acidity", "bitterness", "sweetness", "body", "aroma", "aftertaste", "clarity", "complexity", "astringency", "intensity", "caffeine", "balance", "mouthfeel", "freshness", "fragrance", "sourness", "saltiness", "umami", "flavorIntensity", "smoothness", "oiliness", "roughness", "viscosity"],
+    "method": ["espresso-semi", "espresso-super", "espresso-lever", "capsule", "moka", "v60", "chemex", "kalita", "french-press", "aeropress", "cold-brew", "turkish", "phin", "siphon", "drip-machine"],
+    "serving": ["black", "sugar", "dairy-milk", "plant-milk", "milk-foam", "syrup"],
+    "occasion": ["morning", "focus", "after-meal", "afternoon", "night", "pre-workout", "leisure"]
+  },
+  "labels": {
+    "form": { "roasted": "دانهٔ برشته (آمادهٔ آسیاب و دم‌آوری)", "green": "دانهٔ سبز (نیازمند برشته‌کاری)" },
+    "formShort": { "roasted": "برشته", "green": "سبز" },
+    "recordType": { "single-origin": "تک‌خاستگاه", "blend": "ترکیب (بلند)", "brand-lead": "سرنخ برند (بدون محصول مشخص)", "reference": "مرجع آموزشی" },
+    "categoryGroup": {
+      "single-origin-arabica": "تک‌خاستگاه عربیکا",
+      "single-origin-robusta": "تک‌خاستگاه روبوستا",
+      "rare-premium": "کمیاب و ممتاز",
+      "experimental": "فرآوری تجربی",
+      "decaf": "بدون کافئین (دیکف)",
+      "flavored": "طعم‌دار",
+      "espresso-blend": "ترکیب اسپرسو",
+      "commercial-blend": "ترکیب تجاری",
+      "green-reference": "مرجع دانهٔ سبز"
+    },
+    "species": { "arabica": "عربیکا (Arabica)", "robusta": "روبوستا (Robusta / Canephora)" },
+    "roastLevel": { "light": "روشن (Light)", "medium-light": "متوسط‌روشن (Medium-Light)", "medium": "متوسط (Medium)", "medium-dark": "متوسط‌تیره (Medium-Dark)", "dark": "تیره (Dark)" },
+    "process": { "washed": "شسته (Washed)", "natural": "طبیعی / خشک (Natural)", "honey": "عسلی (Honey)", "anaerobic": "تخمیر بی‌هوازی (Anaerobic)", "wet-hulled": "پوست‌گیری مرطوب (Wet-hulled)", "carbonic-maceration": "خیساندن کربنیک (Carbonic Maceration)", "decaf": "کافئین‌زدایی‌شده (Decaf)", "other": "سایر / تجربی" },
+    "availabilityStatus": { "easy-access": "دسترسی آسان", "limited": "دسترسی محدود", "online-listed": "فهرست‌شده آنلاین", "not-verified": "تأییدنشده", "reference-only": "فقط مرجع" },
+    "availabilityDescription": {
+      "easy-access": "چند فروشندهٔ معتبر (از جمله در اصفهان یا با ارسال به اصفهان) این دسته را عرضه کرده‌اند. موجودی لحظه‌ای تضمین نیست.",
+      "limited": "فقط یک یا چند فروشندهٔ محدود دیده شد یا عرضه متناوب است.",
+      "online-listed": "در یک یا دو فروشگاه آنلاین فهرست شده؛ موجود بودن فعلی بررسی نشده است.",
+      "not-verified": "مسیر خرید قابل‌اتکایی تأیید نشده است.",
+      "reference-only": "رکورد آموزشی/مرجع؛ به‌عنوان کالای قابل‌خرید در ایران معرفی نمی‌شود."
+    },
+    "accessMode": { "physical-isfahan": "فروشگاه حضوری در اصفهان", "online-isfahan": "آنلاین از اصفهان", "online-national": "آنلاین سراسری با ارسال به اصفهان" },
+    "valueLevel": { "economical": "اقتصادی", "mid-range": "میان‌رده", "expensive": "گران", "very-expensive": "بسیار گران", "unknown": "نامشخص" },
+    "valueSymbol": { "economical": "●○○○", "mid-range": "●●○○", "expensive": "●●●○", "very-expensive": "●●●●", "unknown": "؟" },
+    "evidenceType": { "vendor-claimed": "ادعای فروشنده", "manufacturer-claimed": "ادعای تولیدکننده", "independent-source": "منبع مستقل", "model-estimate": "تخمین مدل", "general-reference": "مرجع عمومی", "user-entered": "واردشده توسط شما", "unknown": "نامشخص" },
+    "dataStatus": { "vendor-detailed": "دادهٔ تفصیلی فروشنده", "vendor-basic": "دادهٔ پایهٔ فروشندگان", "brand-lead": "سرنخ برند", "reference": "مرجع", "user-entered": "ثبت شخصی" },
+    "commercialType": { "specialty": "اسپشیالتی (طبق منبع)", "premium-commercial": "تجاری ممتاز", "commercial": "تجاری", "unknown": "نامشخص" },
+    "caffeineRelative": { "low": "کم", "medium": "متوسط", "high": "زیاد", "very-high": "خیلی زیاد" },
+    "caffeineAim": { "any": "فرقی نمی‌کند", "low": "کم", "medium": "متوسط", "high": "زیاد", "max": "حداکثر" },
+    "states": { "neutral": "خنثی", "prefer": "ترجیح", "must": "الزامی", "avoid": "پرهیز" },
+    "stateHelp": {
+      "neutral": "ترجیحی ندارم یا نمی‌دانم؛ در رتبه‌بندی اثری ندارد.",
+      "prefer": "دوست دارم؛ اگر داده پشتیبانی کند امتیاز بیشتری می‌گیرد.",
+      "must": "حتماً باید باشد؛ تضاد قطعیِ ثبت‌شده حذف می‌کند، ولی دادهٔ نامعلوم حذف نمی‌شود.",
+      "avoid": "دوست ندارم؛ وجود قطعیِ ثبت‌شده حذف می‌کند، ولی دادهٔ نامعلوم حذف نمی‌شود."
+    },
+    "familyCompleteness": { "unknown": "یادداشت طعمی ثبت نشده", "partial": "یادداشت‌های فروشنده (ممکن است ناقص باشد)", "complete": "پروفایل کامل اعلام‌شده" },
+    "selectionGroups": { "species": "گونه", "roast": "سطح برشت", "process": "فرآوری", "origin": "خاستگاه", "availability": "دسترسی", "categoryGroup": "گروه دسته" },
+    "dims": { "form": "فرم دانه", "method": "روش دم‌آوری", "family": "خانوادهٔ طعمی", "sensory": "ویژگی حسی", "serving": "سبک سرو", "occasion": "موقعیت", "caffeine": "کافئین", "value": "جایگاه قیمتی", "species": "گونه", "roast": "برشت", "process": "فرآوری", "origin": "خاستگاه", "availability": "دسترسی", "categoryGroup": "گروه دسته", "accessibility": "دسترسی‌پذیری", "attributes": "گونه/خاستگاه/فرآوری", "servingOccasion": "سرو و موقعیت", "flavor": "خانوادهٔ طعمی", "occasions": "موقعیت‌های مصرف", "caffeineAim": "هدف کافئین" }
+  },
+  "flavorFamilies": [
+    { "id": "floral", "fa": "گل‌دار", "en": "Floral", "color": "#d9a7c7", "description": "عطری لطیف و معطر شبیه بوی گل‌ها؛ معمولاً در قهوه‌های روشن و شسته بیشتر حس می‌شود و بیشتر در «بو» تا «مزه» خودش را نشان می‌دهد.", "examples": ["یاس", "بهار نارنج", "گل سرخ", "اسطوخودوس", "شکوفهٔ قهوه"], "clarification": "یعنی رایحه‌ای شبیه گل؛ گلی به قهوه اضافه نشده است. با «عطری/ادویه‌ای» فرق دارد که گرم‌تر و تندتر است." },
+    { "id": "citrus", "fa": "مرکباتی", "en": "Citrus", "color": "#f2c14e", "description": "ترشی روشن و شاداب شبیه پوست یا آب مرکبات؛ نشانهٔ اسیدیتهٔ زنده، نه ترشیدگی.", "examples": ["لیمو ترش", "پوست پرتقال", "گریپ‌فروت", "نارنگی", "لیمو عمانی تازه"], "clarification": "مرکباتی یعنی ترشیِ تمیز و میوه‌ای. اگر ترشی تند و سرکه‌ای باشد، در دستهٔ «ترش/تخمیری» یا نقص قرار می‌گیرد." },
+    { "id": "berry", "fa": "میوه‌های قرمز و توت‌ها", "short": "توت‌ها", "en": "Berry", "color": "#b8336a", "description": "شیرینی و ترشی میوه‌های ریز قرمز و تیره؛ در قهوه‌های نچرال آفریقایی رایج است.", "examples": ["تمشک", "توت‌فرنگی", "شاه‌توت", "زغال‌اخته", "انگور سیاه"], "clarification": "طعم توت‌ها معمولاً همراه شیرینی است؛ با «شرابی» که پیچیده‌تر و کمی تخمیری است فرق دارد." },
+    { "id": "stone-fruit", "fa": "میوه‌های هسته‌دار", "short": "هسته‌دار", "en": "Stone fruit", "color": "#f08a4b", "description": "شیرینی آبدار و نرم میوه‌های هسته‌دار؛ ترشیِ ملایم‌تر از مرکبات.", "examples": ["هلو", "زردآلو", "آلو", "گیلاس", "شلیل"], "clarification": "از مرکبات نرم‌تر و شیرین‌تر است و تیزی کمتری دارد." },
+    { "id": "tropical", "fa": "میوه‌های استوایی", "short": "استوایی", "en": "Tropical fruit", "color": "#ffb347", "description": "میوه‌ای و شیرینِ پررنگ، گاهی همراه با کمی تخمیر؛ در فرآوری‌های نچرال و تجربی دیده می‌شود.", "examples": ["انبه", "آناناس", "پشن‌فروت", "موز رسیده", "پاپایا"], "clarification": "وقتی خیلی شیرین و رسیده باشد ممکن است به سمت «تخمیری» برود." },
+    { "id": "dried-fruit", "fa": "میوهٔ خشک", "en": "Dried fruit", "color": "#8c4a2f", "description": "شیرینی غلیظ و گرم میوه‌های خشک‌شده؛ معمولاً با بدنهٔ بیشتر و برشت متوسط همراه است.", "examples": ["کشمش", "خرما", "انجیر خشک", "آلو بخارا", "قیسی"], "clarification": "به معنی اضافه کردن میوهٔ خشک نیست؛ تشبیه شیرینی متراکم است." },
+    { "id": "sweet-caramel", "fa": "شیرین / کاراملی", "en": "Sweet / Caramel", "color": "#c98b3a", "description": "حس شیرینی قندی و کاراملی‌شده که از قندهای خود دانه و واکنش‌های برشت می‌آید.", "examples": ["کارامل", "عسل", "شکر قهوه‌ای", "تافی", "شیره انگور"], "clarification": "«شیرینی ادراکی» قهوه با شکر اضافه‌شده فرق دارد؛ قهوه بدون شکر هم می‌تواند شیرین حس شود." },
+    { "id": "nutty", "fa": "مغزی", "en": "Nutty", "color": "#a67b5b", "description": "طعم گرم و آشنای مغزها؛ در برشت متوسط و قهوه‌های برزیل و آمریکای مرکزی رایج است.", "examples": ["فندق", "بادام بوداده", "گردو", "بادام‌زمینی", "پسته بوداده"], "clarification": "معمولاً با کاکائو همراه است و ترشی کمتری دارد." },
+    { "id": "cocoa", "fa": "کاکائو / شکلات", "en": "Cocoa / Chocolate", "color": "#5b3a29", "description": "طعم شکلاتی از شیر‌شکلات تا شکلات تلخ؛ پرطرفدارترین خانواده برای اسپرسو و نوشیدنی‌های شیری.", "examples": ["شکلات تلخ", "شیرشکلات", "پودر کاکائو", "نوتلا", "براونی"], "clarification": "شکلات تلخ با «تلخی سوخته» یکی نیست؛ اولی گرم و خوشایند است، دومی تند و خشک." },
+    { "id": "spice", "fa": "ادویه‌ای", "en": "Spices", "color": "#b5562b", "description": "رایحهٔ گرم و تند ادویه‌ها؛ گاهی در قهوه‌های اندونزی، هند و برشت‌های تیره‌تر.", "examples": ["دارچین", "میخک", "هل", "فلفل سیاه", "زنجبیل"], "clarification": "تشبیه است؛ ادویه‌ای اضافه نشده، مگر قهوهٔ «طعم‌دار» باشد." },
+    { "id": "roasted-smoky", "fa": "برشته / دودی", "en": "Roasted / Smoky", "color": "#3b2a22", "description": "طعم‌های حاصل از برشت پررنگ؛ از نان تست‌شده تا دودی و تنباکویی.", "examples": ["نان تست", "دود چوب", "تنباکو", "قهوهٔ تیره", "مالت بوداده"], "clarification": "کمی برشتگی مطلوب است؛ «سوخته و خاکستری» معمولاً نشانهٔ برشت بیش از حد است." },
+    { "id": "green-herbal", "fa": "سبز / گیاهی", "en": "Green / Herbal", "color": "#6b8f4e", "description": "حس تازه یا خام گیاهی؛ مقدار کم آن ممکن است تازگی بدهد و مقدار زیادش نشانهٔ برشت کم یا دانهٔ نارس است.", "examples": ["نعناع تازه", "ریحان", "نخود سبز", "علف تازه‌چیده", "برگ چای سبز"], "clarification": "«گیاهی تازه» با «علفیِ خام و نپخته» فرق دارد؛ دومی معمولاً نامطلوب است." },
+    { "id": "earthy-woody", "fa": "خاکی / چوبی", "en": "Earthy / Woody", "color": "#6d5a46", "description": "حس خاک مرطوب، چوب و قارچ؛ در قهوه‌های سوماترا و برخی روبوستاها رایج‌تر است.", "examples": ["چوب سدر", "خاک باران‌خورده", "قارچ", "برگ خشک", "تنهٔ درخت"], "clarification": "خاکیِ ملایم می‌تواند دلنشین باشد؛ «کپکی یا نم‌زده» نقص است." },
+    { "id": "tea-wine", "fa": "چای‌مانند / شرابی", "en": "Tea-like / Wine-like", "color": "#8e2c48", "description": "بافت سبک چای یا حس پیچیده و ترش‌وشیرین شراب؛ در قهوه‌های روشن و برخی نچرال‌ها.", "examples": ["چای سیاه", "چای ارل‌گری", "آب انگور قرمز", "انار", "شاتوت"], "clarification": "«شرابی» تشبیه حس پیچیدگی و کمی تخمیر است؛ الکلی در قهوه نیست." },
+    { "id": "fermented", "fa": "ترش / تخمیری", "en": "Sour / Fermented", "color": "#9a7b1f", "description": "ترشی و رایحه‌ای که از تخمیر می‌آید؛ در فرآوری‌های بی‌هوازی و نچرال ممکن است عمدی و کنترل‌شده باشد.", "examples": ["ماست", "کامبوچا", "میوهٔ خیلی رسیده", "سرکهٔ سیب ملایم", "نان خمیرترش"], "clarification": "تخمیر کنترل‌شده می‌تواند پیچیدگی بیاورد؛ بوی سرکهٔ تند، حلّال یا الکل زیاد معمولاً نقص است." },
+    { "id": "grain-bread", "fa": "غلاتی / نانی", "en": "Grain / Bread-like", "color": "#c7a76c", "description": "طعم غلات بوداده، نان و بیسکویت؛ در برشت‌های متوسط و قهوه‌های تجاری رایج است.", "examples": ["نان تازه", "بیسکویت", "جو دوسر", "غلات صبحانه", "مالت"], "clarification": "اگر شبیه «کاه یا کاغذ» باشد معمولاً نشانهٔ کهنگی است، نه طعم مطلوب." },
+    { "id": "savory-umami", "fa": "شور / اومامی", "en": "Savory / Umami", "color": "#7a6a53", "description": "حس طعم‌دار و پُر شبیه آبگوشت یا گوجهٔ پخته؛ در قهوه کم‌یاب است و گاهی در اسپرسوهای غلیظ حس می‌شود.", "examples": ["آبگوشت", "گوجه‌فرنگی پخته", "سس سویا", "قارچ تفت‌داده", "پنیر کهنه"], "clarification": "کمی اومامی به عمق کمک می‌کند؛ شوری زیاد معمولاً از عصاره‌گیری نامناسب است." },
+    { "id": "unusual-defect", "fa": "نامعمول و نقص‌های احتمالی", "short": "نامعمول / نقص", "en": "Unusual notes / Possible defects", "color": "#7d7d7d", "description": "نت‌هایی که ممکن است نشانهٔ مشکل در نگهداری، فرآوری یا برشت باشند، یا گاهی ویژگی عمدی یک فرآوری تجربی.", "examples": ["مقوا / کاغذ", "لاستیک", "دارویی", "کپک / نم", "روغن کهنه (تندی)"], "clarification": "هر نت عجیب لزوماً نقص نیست؛ اما بوی کپک، تندیِ روغن کهنه، حلّال یا سرکهٔ تند معمولاً نامطلوب است." }
+  ],
+  "sensoryAttributes": [
+    { "id": "acidity", "fa": "اسیدیته / روشنی", "en": "Acidity / Brightness", "group": "taste", "description": "حس زنده، شاداب و تیز روی زبان؛ مثل گازی که به سیب سبز یا پرتقال می‌زنید. اسیدیتهٔ خوب تمیز و میوه‌ای است.", "scale": { "low": "۰–۳: صاف و آرام، مثل شیرشکلات", "mid": "۴–۶: زنده اما متعادل", "high": "۷–۱۰: تیز و درخشان، مثل لیموناد" } },
+    { "id": "bitterness", "fa": "تلخی", "en": "Bitterness", "group": "taste", "description": "مزهٔ پایه‌ای تلخ، مثل شکلات تلخ یا چای پررنگ. مقدار متعادلش ساختار می‌دهد.", "scale": { "low": "۰–۳: تلخی کم", "mid": "۴–۶: مثل شکلات ۷۰٪", "high": "۷–۱۰: تلخی غالب، مثل اسپرسوی تیره" } },
+    { "id": "sweetness", "fa": "شیرینی ادراکی", "en": "Perceived sweetness", "group": "taste", "description": "حس شیرینی طبیعی قهوه بدون شکر؛ مثل شیرینی کارامل یا میوهٔ رسیده.", "scale": { "low": "۰–۳: خشک و بی‌شیرینی", "mid": "۴–۶: شیرینی ملایم", "high": "۷–۱۰: شیرین و گرد، مثل عسل" } },
+    { "id": "body", "fa": "بدنه", "en": "Body", "group": "mouthfeel", "description": "سنگینی و پری نوشیدنی در دهان؛ تفاوت آب، شیر کم‌چرب و شیر پرچرب.", "scale": { "low": "۰–۳: سبک مثل چای", "mid": "۴–۶: مثل شیر کم‌چرب", "high": "۷–۱۰: سنگین و شربتی" } },
+    { "id": "aroma", "fa": "رایحه (قهوهٔ دم‌شده)", "en": "Aroma", "group": "aroma", "description": "بویی که از قهوهٔ آماده بلند می‌شود.", "scale": { "low": "۰–۳: کم‌بو", "mid": "۴–۶: معطر", "high": "۷–۱۰: بسیار پرعطر" } },
+    { "id": "aftertaste", "fa": "پس‌طعم", "en": "Aftertaste / Finish", "group": "taste", "description": "طعمی که بعد از قورت دادن در دهان می‌ماند؛ طول و خوشایندی آن.", "scale": { "low": "۰–۳: کوتاه و سریع محو می‌شود", "mid": "۴–۶: متوسط", "high": "۷–۱۰: طولانی و ماندگار" } },
+    { "id": "clarity", "fa": "شفافیت طعم", "en": "Flavor clarity", "group": "taste", "description": "چقدر طعم‌ها جدا و واضح تشخیص داده می‌شوند؛ مثل شنیدن تک‌تک سازها در یک قطعه.", "scale": { "low": "۰–۳: طعم‌ها درهم و یکپارچه", "mid": "۴–۶: نسبتاً واضح", "high": "۷–۱۰: بسیار شفاف و تفکیک‌پذیر" } },
+    { "id": "complexity", "fa": "پیچیدگی", "en": "Complexity", "group": "taste", "description": "تعداد لایه‌ها و تغییر طعم با سرد شدن قهوه. پیچیدگی با «شدت» یکی نیست.", "scale": { "low": "۰–۳: ساده و آشنا", "mid": "۴–۶: چندلایه", "high": "۷–۱۰: بسیار لایه‌لایه و متغیر" } },
+    { "id": "astringency", "fa": "گسی / خشک‌کنندگی", "en": "Astringency", "group": "mouthfeel", "description": "حس خشک شدن و جمع شدن دهان؛ مثل چای خیلی دم‌کشیده یا پوست انار. با تلخی فرق دارد.", "scale": { "low": "۰–۳: نرم", "mid": "۴–۶: کمی گس", "high": "۷–۱۰: خیلی گس و خشک‌کننده" } },
+    { "id": "intensity", "fa": "شدت کلی", "en": "Overall intensity", "group": "other", "description": "قدرت کلی نوشیدنی در حس شما؛ ترکیبی از طعم، بدنه و تلخی.", "scale": { "low": "۰–۳: ملایم", "mid": "۴–۶: متوسط", "high": "۷–۱۰: قوی و پرزور" } },
+    { "id": "caffeine", "fa": "کافئین نسبی", "en": "Relative caffeine", "group": "other", "description": "مقایسهٔ تقریبی کافئین؛ به گونه، مقدار قهوه و روش دم‌آوری بستگی دارد و یک عدد دقیق نیست.", "scale": { "low": "۰–۳: کم (مثل دیکف)", "mid": "۴–۶: عربیکای معمولی", "high": "۷–۱۰: روبوستا یا ترکیب‌های روبوستادار" } },
+    { "id": "balance", "fa": "تعادل", "en": "Balance", "group": "taste", "description": "هماهنگی ترشی، شیرینی، تلخی و بدنه به‌طوری که هیچ‌کدام بیش از حد غالب نباشد.", "scale": { "low": "۰–۳: یک ویژگی غالب است", "mid": "۴–۶: نسبتاً متعادل", "high": "۷–۱۰: کاملاً هماهنگ" } },
+    { "id": "mouthfeel", "fa": "حس دهانی", "en": "Mouthfeel", "group": "mouthfeel", "description": "کیفیت بافت در دهان: مخملی، کرمی، آبکی یا زبر.", "scale": { "low": "۰–۳: آبکی", "mid": "۴–۶: نرم", "high": "۷–۱۰: کرمی و مخملی" } },
+    { "id": "freshness", "fa": "تازگی", "en": "Freshness", "group": "other", "description": "زنده بودن عطر و طعم که با گذشت زمان از برشت کم می‌شود.", "scale": { "low": "۰–۳: کهنه و بی‌روح", "mid": "۴–۶: قابل قبول", "high": "۷–۱۰: تازه و پرانرژی" } },
+    { "id": "fragrance", "fa": "عطر پودر خشک", "en": "Dry fragrance", "group": "aroma", "description": "بوی قهوهٔ آسیاب‌شده پیش از اضافه کردن آب. با «رایحهٔ» قهوهٔ دم‌شده فرق دارد.", "scale": { "low": "۰–۳: کم‌عطر", "mid": "۴–۶: معطر", "high": "۷–۱۰: بسیار پرعطر" } },
+    { "id": "sourness", "fa": "ترشیِ نامطلوب", "en": "Sourness perception", "group": "taste", "description": "ترشی تند، ناپخته یا سرکه‌ای؛ برخلاف اسیدیتهٔ خوب، تمیز و میوه‌ای نیست. معمولاً نشانهٔ عصاره‌گیری کم یا نقص است.", "scale": { "low": "۰–۳: تقریباً بدون ترشی آزاردهنده", "mid": "۴–۶: محسوس", "high": "۷–۱۰: ترشی آزاردهنده" } },
+    { "id": "saltiness", "fa": "شوری", "en": "Saltiness", "group": "taste", "description": "حس شوری خفیف؛ در قهوه کم است و مقدار زیادش معمولاً از عصاره‌گیری نامناسب می‌آید.", "scale": { "low": "۰–۳: حس نمی‌شود", "mid": "۴–۶: کمی", "high": "۷–۱۰: محسوس" } },
+    { "id": "umami", "fa": "اومامی / طعم‌داری", "en": "Umami / Savory", "group": "taste", "description": "حس پر و طعم‌دار شبیه آبگوشت؛ در قهوه نادر و ظریف است.", "scale": { "low": "۰–۳: نیست", "mid": "۴–۶: کمی", "high": "۷–۱۰: واضح" } },
+    { "id": "flavorIntensity", "fa": "شدت طعم در دهان", "en": "Flavor intensity", "group": "taste", "description": "پررنگی خود طعم‌ها (نه تلخی یا بدنه)؛ مثل تفاوت آب‌میوهٔ رقیق و غلیظ.", "scale": { "low": "۰–۳: کم‌رنگ", "mid": "۴–۶: واضح", "high": "۷–۱۰: پررنگ و پرطعم" } },
+    { "id": "smoothness", "fa": "نرمی", "en": "Smoothness", "group": "mouthfeel", "description": "نبود زبری و تندی؛ نوشیدنی بدون ضربه و گوشهٔ تیز پایین می‌رود.", "scale": { "low": "۰–۳: زبر و تند", "mid": "۴–۶: نسبتاً نرم", "high": "۷–۱۰: کاملاً نرم و روان" } },
+    { "id": "oiliness", "fa": "روغنی بودن", "en": "Oiliness", "group": "mouthfeel", "description": "حس لایهٔ روغنی روی زبان؛ در برشت‌های تیره و روش‌های بدون فیلتر کاغذی بیشتر است.", "scale": { "low": "۰–۳: تمیز", "mid": "۴–۶: کمی روغنی", "high": "۷–۱۰: روغنی و چرب" } },
+    { "id": "roughness", "fa": "زبری / گچی بودن", "en": "Roughness / Chalkiness", "group": "mouthfeel", "description": "حس ذرات ریز یا گچی در دهان؛ با گسی (خشک‌کنندگی) فرق دارد.", "scale": { "low": "۰–۳: صاف", "mid": "۴–۶: کمی زبر", "high": "۷–۱۰: گچی و دانه‌دار" } },
+    { "id": "viscosity", "fa": "غلظت / گرانروی", "en": "Thickness / Viscosity", "group": "mouthfeel", "description": "کندی جریان نوشیدنی در دهان؛ مثل تفاوت آب و شربت. بخشی از بدنه است اما همان نیست.", "scale": { "low": "۰–۳: رقیق", "mid": "۴–۶: کمی غلیظ", "high": "۷–۱۰: شربتی" } }
+  ],
+  "comparisons": [
+    { "id": "acidity-vs-sourness", "title": "اسیدیته در برابر ترشیِ نامطلوب", "a": "acidity", "b": "sourness", "text": "اسیدیته مثل گاز زدن به پرتقال تازه است: روشن، تمیز و همراه شیرینی. ترشیِ نامطلوب شبیه سرکه یا میوهٔ نارس است: تند، بی‌شیرینی و گاهی نشانهٔ عصاره‌گیری کم. قهوه می‌تواند اسیدیتهٔ بالا و ترشیِ نامطلوب پایین داشته باشد." },
+    { "id": "bitter-vs-roasty", "title": "تلخی در برابر طعم برشته/سوخته", "a": "bitterness", "b": "roasted-smoky", "text": "تلخی یک مزهٔ پایه است، مثل شکلات تلخ یا چای پررنگ. طعم برشته یا سوخته یک «طعم» است که از برشت زیاد می‌آید: دودی، خاکستری یا تنباکویی. قهوه‌ای می‌تواند تلخی متعادل اما طعم برشتهٔ کم داشته باشد." },
+    { "id": "sweetness-vs-sugar", "title": "شیرینی ادراکی در برابر شکر", "a": "sweetness", "b": "sweet-caramel", "text": "شیرینی ادراکی حسی است که خود قهوه بدون شکر می‌دهد، مثل شیرینی کارامل یا میوهٔ رسیده. شکر اضافه کردن یک «سبک سرو» است و شیرینی طبیعی دانه را نشان نمی‌دهد." },
+    { "id": "aroma-vs-fragrance", "title": "رایحه در برابر عطر پودر خشک", "a": "aroma", "b": "fragrance", "text": "عطر پودر خشک بوی قهوهٔ آسیاب‌شده قبل از آب است. رایحه بوی قهوهٔ دم‌شده است. این دو می‌توانند متفاوت باشند؛ مثلاً پودر بوی کاکائو بدهد و قهوهٔ دم‌شده بوی میوه." },
+    { "id": "body-thickness-oil", "title": "بدنه، غلظت و روغنی بودن", "a": "body", "b": "viscosity", "text": "بدنه، احساس کلی «پری» در دهان است. غلظت یعنی کندی جریان (مثل شربت). روغنی بودن یعنی لایهٔ چرب روی زبان. اسپرسو معمولاً هر سه را بیشتر دارد؛ دم‌آوری با فیلتر کاغذی روغن را کم می‌کند." },
+    { "id": "complexity-vs-intensity", "title": "پیچیدگی در برابر شدت", "a": "complexity", "b": "intensity", "text": "شدت یعنی چقدر قوی و پرزور است. پیچیدگی یعنی چند لایه طعم دارد. یک اسپرسوی تیرهٔ تجاری می‌تواند شدید اما ساده باشد و یک قهوهٔ دمی روشن، ملایم اما بسیار پیچیده." },
+    { "id": "astringency-vs-bitterness", "title": "گسی در برابر تلخی", "a": "astringency", "b": "bitterness", "text": "تلخی یک مزه است که با زبان حس می‌شود. گسی یک حس لمسی است: دهان را خشک و جمع می‌کند، مثل پوست انار یا چای خیلی دم‌کشیده." }
+  ],
+  "species": [
+    { "id": "arabica", "fa": "عربیکا", "en": "Coffea arabica", "caffeine": "متوسط (معمولاً حدود نصف روبوستا)", "sensory": "معمولاً اسیدیتهٔ بیشتر، تنوع طعمی بالا (میوه‌ای، گل‌دار، شکلاتی) و تلخی کمتر.", "uses": "قهوه‌های تک‌خاستگاه، اسپشیالتی، دمی و اسپرسو.", "note": "عربیکا بودن به‌تنهایی کیفیت را تضمین نمی‌کند؛ عربیکای تجاری کم‌کیفیت هم وجود دارد." },
+    { "id": "robusta", "fa": "روبوستا (کانفورا)", "en": "Coffea canephora", "caffeine": "زیاد (معمولاً حدود دو برابر عربیکا)", "sensory": "معمولاً تلخی و بدنهٔ بیشتر، طعم‌های خاکی، غلاتی و کاکائویی تیره و کرمای ضخیم‌تر در اسپرسو.", "uses": "ترکیب‌های اسپرسو، قهوه‌های تجاری، قهوهٔ ویتنامی و نوشیدنی‌های شیری.", "note": "روبوستای باکیفیت (Fine Robusta) هم وجود دارد؛ گونه به‌تنهایی طعم را تعیین نمی‌کند." }
+  ],
+  "processes": [
+    { "id": "washed", "fa": "شسته", "en": "Washed", "description": "پوست و بیشتر لایهٔ لزج میوه پیش از خشک کردن جدا و دانه شسته می‌شود.", "tendencies": "اغلب طعم شفاف‌تر، اسیدیتهٔ روشن‌تر و بدنهٔ سبک‌تر؛ ویژگی‌های خاستگاه واضح‌تر دیده می‌شود." },
+    { "id": "natural", "fa": "طبیعی / خشک", "en": "Natural / Dry", "description": "میوهٔ کامل قهوه با پوست زیر آفتاب یا در خشک‌کن خشک می‌شود.", "tendencies": "اغلب میوه‌ای‌تر، شیرین‌تر و با بدنهٔ بیشتر؛ گاهی رگه‌های تخمیری یا شرابی." },
+    { "id": "honey", "fa": "عسلی", "en": "Honey / Pulped natural", "description": "پوست جدا می‌شود اما بخشی از لایهٔ لزج (موسیلاژ) روی دانه باقی می‌ماند. انواع زرد، قرمز و سیاه بسته به مقدار موسیلاژ و شرایط خشک شدن.", "tendencies": "اغلب بین شسته و نچرال: شیرینی بیشتر از شسته، شفافیت بیشتر از نچرال." },
+    { "id": "anaerobic", "fa": "تخمیر بی‌هوازی", "en": "Anaerobic fermentation", "description": "میوه یا دانه در مخزن بسته و بدون اکسیژن تخمیر می‌شود.", "tendencies": "اغلب طعم‌های پررنگ، میوه‌ای، شرابی یا ادویه‌ای غیرمعمول؛ نتیجه به کنترل فرایند بسیار وابسته است." },
+    { "id": "wet-hulled", "fa": "پوست‌گیری مرطوب", "en": "Wet-hulled (Giling Basah)", "description": "پوستهٔ دانه زمانی که هنوز رطوبت بالایی دارد جدا می‌شود؛ روش رایج اندونزی.", "tendencies": "اغلب بدنهٔ سنگین، اسیدیتهٔ کم و طعم‌های خاکی، چوبی و ادویه‌ای." },
+    { "id": "carbonic-maceration", "fa": "خیساندن کربنیک", "en": "Carbonic maceration", "description": "میوهٔ کامل در محیط سرشار از دی‌اکسید کربن تخمیر می‌شود؛ تکنیکی برگرفته از شراب‌سازی.", "tendencies": "اغلب میوه‌ای بسیار پررنگ و شرابی؛ کمیاب و معمولاً گران." },
+    { "id": "decaf", "fa": "کافئین‌زدایی", "en": "Decaffeination", "description": "حذف بیشتر کافئین از دانهٔ سبز با روش‌هایی مثل آب سوئیسی، CO₂ یا حلّال (مثل اتیل استات).", "tendencies": "ممکن است بخشی از عطر و شدت طعم کم شود؛ کیفیت دیکف‌های امروزی بسیار متفاوت است." },
+    { "id": "other", "fa": "سایر / تجربی", "en": "Other / Experimental", "description": "روش‌هایی مانند اینفیوژن (افزودن میوه یا ادویه حین تخمیر)، تخمیر با مخمر خاص یا دانه‌های بشکه‌ای.", "tendencies": "نتیجه بسیار متنوع است؛ جزئیات را در توضیح منبع بخوانید." }
+  ],
+  "roastLevels": [
+    { "id": "light", "fa": "روشن", "en": "Light", "color": "#b7834f", "description": "برشت کوتاه‌تر؛ رنگ قهوه‌ای روشن و سطح خشک. اسیدیته و طعم‌های خاستگاه برجسته‌تر و حل شدن مواد سخت‌تر است." },
+    { "id": "medium-light", "fa": "متوسط‌روشن", "en": "Medium-light", "color": "#9a6638", "description": "میان روشن و متوسط؛ تعادل میان شفافیت میوه‌ای و شیرینی." },
+    { "id": "medium", "fa": "متوسط", "en": "Medium", "color": "#7a4b28", "description": "شیرینی کاراملی و بدنهٔ متعادل؛ اسیدیته ملایم‌تر. برای اسپرسو و دمی هر دو رایج است." },
+    { "id": "medium-dark", "fa": "متوسط‌تیره", "en": "Medium-dark", "color": "#5a341c", "description": "تلخی شکلاتی، بدنهٔ بیشتر و اسیدیتهٔ کم؛ ممکن است لکه‌های روغن روی دانه دیده شود." },
+    { "id": "dark", "fa": "تیره", "en": "Dark", "color": "#3a2213", "description": "طعم‌های برشته و دودی غالب، اسیدیتهٔ خیلی کم و سطح روغنی. عصاره‌گیری آسان‌تر است." }
+  ],
+  "roastNote": "برچسب برشت میان برشته‌کارها استاندارد یکسانی ندارد؛ «مدیوم» یک برشته‌کار ممکن است برای دیگری «مدیوم‌دارک» باشد. برنامه برچسب خود فروشنده و دستهٔ نرمال‌شده را جدا نگه می‌دارد.",
+  "methods": [
+    { "id": "espresso-semi", "fa": "اسپرسوساز نیمه‌اتوماتیک خانگی", "en": "Semi-automatic espresso", "icon": "espresso-semi", "description": "آب داغ با فشار از قرص فشردهٔ قهوه عبور می‌کند؛ شما آسیاب، پرس و شروع/توقف عصاره‌گیری را کنترل می‌کنید.", "emphasizes": "بدنه، شدت، شیرینی متمرکز و کرما؛ عیب‌ها و ترشی هم پررنگ‌تر دیده می‌شوند.", "roastTendency": "معمولاً برشت متوسط تا متوسط‌تیره؛ برشت روشن هم با تنظیم دقیق‌تر ممکن است.", "serving": "اسپرسو، آمریکانو، کاپوچینو، لاته، فلت‌وایت", "equipment": "دستگاه اسپرسو + آسیاب مخصوص اسپرسو + تمپر", "roastAffinity": ["medium-light", "medium", "medium-dark", "dark"] },
+    { "id": "espresso-super", "fa": "اسپرسوساز تمام‌اتوماتیک", "en": "Super-automatic espresso", "icon": "espresso-super", "description": "دستگاه خودش دانه را آسیاب، دوز و عصاره‌گیری می‌کند و گاهی شیر را هم کف می‌کند.", "emphasizes": "راحتی و ثبات؛ دانه‌های تیره‌تر و کم‌روغن‌تر معمولاً نتیجهٔ بهتری و مشکل کمتری دارند.", "roastTendency": "متوسط تا متوسط‌تیره؛ دانهٔ خیلی روغنی ممکن است آسیاب داخلی را اذیت کند.", "serving": "اسپرسو، لاته، کاپوچینو با یک دکمه", "equipment": "دستگاه تمام‌اتوماتیک با آسیاب داخلی", "roastAffinity": ["medium", "medium-dark"] },
+    { "id": "espresso-lever", "fa": "اسپرسوساز اهرمی دستی", "en": "Manual lever espresso", "icon": "espresso-lever", "description": "فشار با یک اهرم دستی یا فنری ایجاد می‌شود؛ کنترل حسی و دستی زیاد.", "emphasizes": "بافت و شیرینی؛ امکان عصاره‌گیری نرم‌تر.", "roastTendency": "متوسط‌روشن تا متوسط‌تیره.", "serving": "اسپرسو و نوشیدنی‌های شیری", "equipment": "دستگاه اهرمی + آسیاب اسپرسو", "roastAffinity": ["medium-light", "medium", "medium-dark"] },
+    { "id": "capsule", "fa": "دستگاه کپسولی", "en": "Capsule machine", "icon": "capsule", "description": "قهوهٔ آسیاب‌شده در کپسول آماده است و دستگاه با فشار آن را دم می‌کند.", "emphasizes": "راحتی و یکنواختی؛ انتخاب دانه محدود به کپسول‌هاست.", "roastTendency": "وابسته به کپسول؛ معمولاً متوسط تا تیره.", "serving": "اسپرسو، لونگو، نوشیدنی شیری", "equipment": "دستگاه کپسولی سازگار با نوع کپسول", "roastAffinity": ["medium", "medium-dark", "dark"] },
+    { "id": "moka", "fa": "موکاپات", "en": "Moka pot", "icon": "moka", "description": "قهوه‌جوش روگازی که با فشار بخار آب را از قهوه عبور می‌دهد.", "emphasizes": "بدنه و شدت؛ قهوه‌ای پررنگ شبیه اسپرسو اما با کرمای کمتر.", "roastTendency": "متوسط تا تیره؛ آسیاب کمی درشت‌تر از اسپرسو.", "serving": "سیاه، با شیر، با شکر", "equipment": "موکاپات آلومینیومی یا استیل", "roastAffinity": ["medium", "medium-dark", "dark"] },
+    { "id": "v60", "fa": "V60 / دمی پورآور", "en": "V60 / Pour-over", "icon": "v60", "description": "ریختن آهستهٔ آب روی قهوه در قیف مخروطی با فیلتر کاغذی.", "emphasizes": "شفافیت، اسیدیته و نت‌های میوه‌ای و گلی؛ بدنهٔ سبک‌تر.", "roastTendency": "روشن تا متوسط.", "serving": "سیاه، بدون افزودنی", "equipment": "قیف V60، فیلتر کاغذی، کتری گردن‌غازی", "roastAffinity": ["light", "medium-light", "medium"] },
+    { "id": "chemex", "fa": "کمکس", "en": "Chemex", "icon": "chemex", "description": "دمی پورآور در ظرف شیشه‌ای ساعت‌شنی با فیلتر کاغذی ضخیم.", "emphasizes": "طعم بسیار تمیز و شفاف؛ بدنهٔ سبک.", "roastTendency": "روشن تا متوسط.", "serving": "سیاه، برای چند نفر", "equipment": "کمکس + فیلتر مخصوص", "roastAffinity": ["light", "medium-light", "medium"] },
+    { "id": "kalita", "fa": "کالیتا / دریپر کف‌تخت", "en": "Kalita / Flat-bottom dripper", "icon": "kalita", "description": "دریپر با کف تخت و چند سوراخ کوچک که جریان آب را یکنواخت‌تر می‌کند.", "emphasizes": "تعادل میان شفافیت و شیرینی؛ خطای کمتر نسبت به V60.", "roastTendency": "روشن تا متوسط.", "serving": "سیاه", "equipment": "دریپر کف‌تخت + فیلتر موج‌دار", "roastAffinity": ["light", "medium-light", "medium"] },
+    { "id": "french-press", "fa": "فرنچ‌پرس", "en": "French press", "icon": "french-press", "description": "قهوهٔ درشت‌آسیاب چند دقیقه در آب داغ غوطه‌ور می‌ماند و با فیلتر فلزی جدا می‌شود.", "emphasizes": "بدنهٔ کامل، روغن‌ها و حس دهانی سنگین‌تر؛ شفافیت کمتر.", "roastTendency": "متوسط تا تیره.", "serving": "سیاه یا با شیر", "equipment": "فرنچ‌پرس شیشه‌ای یا فلزی", "roastAffinity": ["medium", "medium-dark", "dark"] },
+    { "id": "aeropress", "fa": "ایروپرس", "en": "AeroPress", "icon": "aeropress", "description": "سیلندر پلاستیکی که قهوه را با فشار دست از فیلتر عبور می‌دهد؛ بسیار انعطاف‌پذیر.", "emphasizes": "بسته به دستورالعمل: از تمیز و شفاف تا غلیظ و پررنگ.", "roastTendency": "تقریباً همهٔ سطوح برشت.", "serving": "سیاه، شبه‌اسپرسو، با شیر", "equipment": "ایروپرس + فیلتر کاغذی یا فلزی", "roastAffinity": ["light", "medium-light", "medium", "medium-dark"] },
+    { "id": "cold-brew", "fa": "کلدبرو (دم سرد)", "en": "Cold brew", "icon": "cold-brew", "description": "قهوهٔ درشت‌آسیاب ۱۲ تا ۲۴ ساعت در آب سرد یا دمای اتاق خیس می‌خورد.", "emphasizes": "نرمی، شیرینی و اسیدیتهٔ کم؛ تلخی ملایم.", "roastTendency": "متوسط تا تیره؛ برشت روشن هم طعم میوه‌ای ملایم می‌دهد.", "serving": "با یخ، سیاه یا با شیر", "equipment": "پارچ یا ظرف کلدبرو + فیلتر", "roastAffinity": ["medium", "medium-dark", "dark"] },
+    { "id": "turkish", "fa": "قهوهٔ ترک / جذوه", "en": "Turkish coffee / Cezve", "icon": "turkish", "description": "قهوهٔ پودر بسیار ریز با آب (و اغلب شکر) در قوری کوچک (جذوه) جوشانده می‌شود و تفاله در فنجان می‌ماند.", "emphasizes": "بدنهٔ بسیار سنگین، شدت و تلخی؛ عطر گرم.", "roastTendency": "معمولاً متوسط تا تیره، با آسیاب پودری.", "serving": "در فنجان کوچک، ساده یا با شکر و هل", "equipment": "جذوه (ابریق) + آسیاب پودری", "roastAffinity": ["medium", "medium-dark", "dark"] },
+    { "id": "phin", "fa": "فین ویتنامی", "en": "Vietnamese phin", "icon": "phin", "description": "فیلتر فلزی کوچکی که روی لیوان قرار می‌گیرد و قهوه قطره‌قطره می‌چکد.", "emphasizes": "غلظت و تلخی؛ معمولاً با شیر عسلی.", "roastTendency": "تیره؛ سنتی با روبوستا.", "serving": "با شیر عسلی، با یخ", "equipment": "فیلتر فین", "roastAffinity": ["medium-dark", "dark"] },
+    { "id": "siphon", "fa": "سایفون", "en": "Siphon / Vacuum", "icon": "siphon", "description": "دو محفظهٔ شیشه‌ای؛ بخار آب را بالا می‌برد و خلأ قهوه را پایین می‌کشد.", "emphasizes": "عطر و شفافیت با بدنهٔ متوسط؛ نمایشی و دقیق.", "roastTendency": "روشن تا متوسط.", "serving": "سیاه", "equipment": "سایفون + منبع حرارت", "roastAffinity": ["light", "medium-light", "medium"] },
+    { "id": "drip-machine", "fa": "قهوه‌ساز برقی فیلتری", "en": "Electric drip / batch brewer", "icon": "drip-machine", "description": "دستگاهی که آب داغ را خودکار روی قهوه در فیلتر می‌ریزد؛ مناسب حجم بیشتر.", "emphasizes": "راحتی و حجم؛ طعم متعادل و آشنا.", "roastTendency": "متوسط‌روشن تا متوسط‌تیره.", "serving": "سیاه یا با شیر، لیوان بزرگ", "equipment": "قهوه‌ساز فیلتری + فیلتر کاغذی", "roastAffinity": ["medium-light", "medium", "medium-dark"] }
+  ],
+  "servings": [
+    { "id": "black", "fa": "سیاه / بدون افزودنی", "en": "Black", "description": "خود قهوه بدون شیر و شکر؛ همهٔ ویژگی‌های دانه مستقیم دیده می‌شود." },
+    { "id": "sugar", "fa": "با شکر", "en": "Sugar", "description": "شکر تلخی و ترشی را می‌پوشاند؛ قهوه‌های پرتلخی‌تر معمولاً با شکر خوش‌آیندتر می‌شوند." },
+    { "id": "dairy-milk", "fa": "با شیر لبنی", "en": "Dairy milk", "description": "شیر نیاز به قهوه‌ای با بدنه و طعم شکلاتی/مغزی دارد تا «گم» نشود." },
+    { "id": "plant-milk", "fa": "با شیر گیاهی", "en": "Plant milk", "description": "شیرهای گیاهی (جو، بادام، سویا) طعم خود را دارند؛ قهوه‌های شکلاتی و مغزی معمولاً هماهنگ‌ترند." },
+    { "id": "milk-foam", "fa": "با فوم شیر", "en": "Milk foam", "description": "کاپوچینو و نوشیدنی‌های کف‌دار؛ نیاز به شدت کافی برای عبور از فوم." },
+    { "id": "syrup", "fa": "با سیروپ / طعم‌دهنده", "en": "Syrups", "description": "سیروپ‌ها طعم غالب دارند؛ قهوه‌های کاراملی و شکلاتی کمتر با آن‌ها تضاد پیدا می‌کنند." }
+  ],
+  "occasions": [
+    { "id": "morning", "fa": "صبح", "en": "Morning", "description": "شروع روز؛ معمولاً قهوه‌ای با انرژی و بدنهٔ کافی." },
+    { "id": "focus", "fa": "کار و تمرکز", "en": "Work / Focus", "description": "همراه کار؛ کافئین متوسط تا زیاد." },
+    { "id": "after-meal", "fa": "بعد از غذا", "en": "After a meal", "description": "قهوه‌های شکلاتی، مغزی و برشته‌تر معمولاً پس از غذا دلچسب‌ترند." },
+    { "id": "afternoon", "fa": "عصر", "en": "Afternoon", "description": "قهوه‌ای سبک‌تر و شاداب‌تر برای استراحت عصرگاهی." },
+    { "id": "night", "fa": "شب", "en": "Night", "description": "معمولاً کافئین کم یا دیکف. این برنامه توصیهٔ پزشکی یا خواب نمی‌دهد." },
+    { "id": "pre-workout", "fa": "قبل از ورزش", "en": "Before exercise", "description": "کافئین بیشتر؛ مقدار کافئین تقریبی است و به دوز و روش بستگی دارد." },
+    { "id": "leisure", "fa": "لذت و تفریح", "en": "Leisure", "description": "زمانی برای چشیدن با حوصله؛ قهوه‌های پیچیده و متفاوت." }
+  ],
+  "countries": {
+    "Ethiopia": "اتیوپی", "Kenya": "کنیا", "Colombia": "کلمبیا", "Brazil": "برزیل", "Guatemala": "گواتمالا", "Honduras": "هندوراس",
+    "Costa Rica": "کاستاریکا", "Panama": "پاناما", "El Salvador": "السالوادور", "Nicaragua": "نیکاراگوئه", "Peru": "پرو", "Bolivia": "بولیوی",
+    "Ecuador": "اکوادور", "Mexico": "مکزیک", "Rwanda": "رواندا", "Burundi": "بوروندی", "Tanzania": "تانزانیا", "Uganda": "اوگاندا",
+    "Indonesia": "اندونزی", "India": "هند", "Vietnam": "ویتنام", "Yemen": "یمن", "Papua New Guinea": "پاپوآ گینهٔ نو", "Jamaica": "جامائیکا",
+    "Democratic Republic of the Congo": "کنگو", "China": "چین", "Laos": "لائوس", "Thailand": "تایلند", "Cuba": "کوبا",
+    "Dominican Republic": "جمهوری دومینیکن", "Malawi": "مالاوی", "Zambia": "زامبیا", "Zimbabwe": "زیمبابوه", "Cameroon": "کامرون",
+    "Ivory Coast": "ساحل عاج", "Côte d'Ivoire": "ساحل عاج", "Venezuela": "ونزوئلا", "Myanmar": "میانمار", "Philippines": "فیلیپین",
+    "Malaysia": "مالزی", "Nepal": "نپال", "Hawaii": "هاوایی (آمریکا)", "Sumatra": "سوماترا (اندونزی)", "Java": "جاوه (اندونزی)",
+    "Togo": "توگو", "Angola": "آنگولا", "Madagascar": "ماداگاسکار", "Sierra Leone": "سیرالئون", "Guinea": "گینه", "Ghana": "غنا"
+  },
+  "glossary": [
+    { "term": "تک‌خاستگاه", "en": "Single origin", "text": "قهوه‌ای که از یک کشور، منطقه یا مزرعهٔ مشخص می‌آید، نه ترکیبی از چند خاستگاه." },
+    { "term": "بلند / ترکیب", "en": "Blend", "text": "مخلوط دو یا چند قهوه برای رسیدن به تعادل، ثبات یا طعم خاص؛ مثل ترکیب‌های اسپرسو." },
+    { "term": "اسپشیالتی", "en": "Specialty coffee", "text": "قهوه‌ای که در ارزیابی تخصصی امتیاز بالایی گرفته باشد. این برنامه امتیاز یا درجه را بدون منبع حدس نمی‌زند." },
+    { "term": "کرما", "en": "Crema", "text": "لایهٔ کف طلایی روی اسپرسو که از گازها و روغن‌های قهوه ساخته می‌شود؛ ضخامت آن به‌تنهایی معیار کیفیت نیست." },
+    { "term": "عصاره‌گیری", "en": "Extraction", "text": "حل شدن مواد قهوه در آب. عصاره‌گیری کم معمولاً ترش و رقیق و عصاره‌گیری زیاد تلخ و گس است." },
+    { "term": "واریته / کالتیوار", "en": "Variety / Cultivar", "text": "نژاد گیاهی درون یک گونه، مثل گیشا، بوربن، تیپیکا یا SL28 در عربیکا." },
+    { "term": "گیشا / گشا", "en": "Geisha / Gesha", "text": "واریته‌ای از عربیکا با ریشهٔ اتیوپیایی که به عطر گلی و چای‌مانند شهرت دارد و معمولاً گران است." },
+    { "term": "پیبری", "en": "Peaberry", "text": "میوه‌ای که به‌جای دو دانهٔ نیم‌گرد، یک دانهٔ گرد دارد؛ معمولاً جداسازی و جداگانه فروخته می‌شود." },
+    { "term": "ارتفاع کشت", "en": "Altitude", "text": "ارتفاع مزرعه از سطح دریا؛ ارتفاع بیشتر اغلب به رسیدن آهسته‌تر و دانهٔ متراکم‌تر کمک می‌کند، اما قانون قطعی نیست." },
+    { "term": "استراحت پس از برشت", "en": "Degassing / Resting", "text": "دانهٔ تازه‌برشته گاز CO₂ آزاد می‌کند؛ بسیاری از برشته‌کارها چند روز استراحت را برای اسپرسو توصیه می‌کنند." },
+    { "term": "دانهٔ سبز", "en": "Green coffee", "text": "دانهٔ خام و برشته‌نشدهٔ قهوه. برای دم‌آوری قابل استفاده نیست و ابتدا باید برشته شود." },
+    { "term": "روبوستای مرغوب", "en": "Fine Robusta", "text": "روبوستایی که با دقت برداشت و فرآوری شده و کیفیت طعمی بالاتری از روبوستای تجاری دارد." }
+  ],
+  "quiz": {
+    "quickOrder": ["q-choc-citrus", "q-body", "q-aroma", "q-complexity", "q-bitter-bright", "q-serving", "q-sweet", "q-caffeine", "q-ferment", "q-occasion"],
+    "advancedOrder": ["q-choc-citrus", "q-body", "q-aroma", "q-complexity", "q-bitter-bright", "q-serving", "q-sweet", "q-caffeine", "q-ferment", "q-occasion", "q-fruit-type", "q-spice", "q-smoky", "q-earthy", "q-herbal", "q-tea-wine", "q-aftertaste", "q-astringency", "q-smooth", "q-clarity", "q-experimental", "q-method"],
+    "questions": [
+      { "id": "q-choc-citrus", "text": "کدام را بیشتر دوست دارید؟", "hint": "به یک تکه شکلات تلخ در برابر یک برش پرتقال فکر کنید.", "options": [
+        { "id": "choc", "label": "شکلات تلخ", "example": "گرم، کم‌ترش، کمی تلخ", "effects": [ { "type": "family", "id": "cocoa", "state": "prefer" }, { "type": "sensory", "id": "acidity", "state": "prefer", "target": 3, "tol": 2 } ] },
+        { "id": "citrus", "label": "مرکبات تازه", "example": "روشن، شاداب، ترش‌وشیرین", "effects": [ { "type": "family", "id": "citrus", "state": "prefer" }, { "type": "sensory", "id": "acidity", "state": "prefer", "target": 7, "tol": 2 } ] },
+        { "id": "both", "label": "هر دو", "example": "تعادل میان این دو", "effects": [ { "type": "family", "id": "cocoa", "state": "prefer" }, { "type": "family", "id": "citrus", "state": "prefer" }, { "type": "sensory", "id": "acidity", "state": "prefer", "target": 5, "tol": 2 } ] },
+        { "id": "unsure", "label": "مطمئن نیستم", "example": "", "effects": [] } ] },
+      { "id": "q-body", "text": "بافت قهوه در دهان چطور باشد؟", "hint": "مقایسهٔ شیر پرچرب و غلیظ با یک چای سبک.", "options": [
+        { "id": "heavy", "label": "سنگین و شربتی", "example": "مثل شیر پرچرب یا شکلات داغ", "effects": [ { "type": "sensory", "id": "body", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "medium", "label": "متوسط", "example": "مثل شیر معمولی", "effects": [ { "type": "sensory", "id": "body", "state": "prefer", "target": 5, "tol": 2 } ] },
+        { "id": "light", "label": "سبک و چای‌مانند", "example": "مثل چای یا آب‌میوهٔ رقیق", "effects": [ { "type": "sensory", "id": "body", "state": "prefer", "target": 3, "tol": 2 }, { "type": "family", "id": "tea-wine", "state": "prefer" } ] },
+        { "id": "unsure", "label": "فرقی نمی‌کند", "example": "", "effects": [] } ] },
+      { "id": "q-aroma", "text": "کدام بو برایتان دلنشین‌تر است؟", "hint": "بوی گل یاس در برابر بوی فندق بوداده.", "options": [
+        { "id": "floral", "label": "گلی و لطیف", "example": "یاس، بهار نارنج", "effects": [ { "type": "family", "id": "floral", "state": "prefer" } ] },
+        { "id": "nutty", "label": "مغزی و گرم", "example": "فندق، بادام بوداده", "effects": [ { "type": "family", "id": "nutty", "state": "prefer" } ] },
+        { "id": "both", "label": "هر دو", "example": "", "effects": [ { "type": "family", "id": "floral", "state": "prefer" }, { "type": "family", "id": "nutty", "state": "prefer" } ] },
+        { "id": "unsure", "label": "نمی‌دانم", "example": "", "effects": [] } ] },
+      { "id": "q-complexity", "text": "قهوه‌ای ساده و آشنا یا لایه‌لایه و متفاوت؟", "hint": "مثل یک غذای خانگی آشنا در برابر یک غذای چندطعمی.", "options": [
+        { "id": "simple", "label": "ساده و آشنا", "example": "همیشه همان طعم مطمئن", "effects": [ { "type": "sensory", "id": "complexity", "state": "prefer", "target": 3, "tol": 2 } ] },
+        { "id": "complex", "label": "لایه‌لایه و کشف‌کردنی", "example": "هر جرعه چیز تازه‌ای", "effects": [ { "type": "sensory", "id": "complexity", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "unsure", "label": "فرقی نمی‌کند", "example": "", "effects": [] } ] },
+      { "id": "q-bitter-bright", "text": "اگر مجبور باشید یکی را انتخاب کنید:", "hint": "تلخی پررنگ برشته در برابر ترشی میوه‌ای روشن.", "options": [
+        { "id": "bitter", "label": "تلخی پررنگ و برشته", "example": "مثل اسپرسوی ایتالیایی تیره", "effects": [ { "type": "sensory", "id": "bitterness", "state": "prefer", "target": 7, "tol": 2 }, { "type": "family", "id": "roasted-smoky", "state": "prefer" } ] },
+        { "id": "bright", "label": "ترشی میوه‌ای روشن", "example": "مثل قهوهٔ دمی روشن", "effects": [ { "type": "sensory", "id": "acidity", "state": "prefer", "target": 7, "tol": 2 }, { "type": "sensory", "id": "bitterness", "state": "avoid", "target": 8, "tol": 2 } ] },
+        { "id": "neither", "label": "هیچ‌کدام زیاد نباشد", "example": "متعادل و ملایم", "effects": [ { "type": "sensory", "id": "bitterness", "state": "prefer", "target": 4, "tol": 2 }, { "type": "sensory", "id": "acidity", "state": "prefer", "target": 4, "tol": 2 } ] },
+        { "id": "unsure", "label": "نمی‌دانم", "example": "", "effects": [] } ] },
+      { "id": "q-serving", "text": "قهوه را معمولاً چطور می‌نوشید؟", "hint": "می‌توانید بعداً چند سبک را با هم انتخاب کنید.", "options": [
+        { "id": "black", "label": "سیاه، بدون افزودنی", "example": "اسپرسو یا آمریکانو ساده", "effects": [ { "type": "serving", "value": "black" } ] },
+        { "id": "milk", "label": "با شیر", "example": "لاته، کاپوچینو", "effects": [ { "type": "serving", "value": "dairy-milk" }, { "type": "serving", "value": "milk-foam" }, { "type": "sensory", "id": "body", "state": "prefer", "target": 7, "tol": 2 } ] },
+        { "id": "plant", "label": "با شیر گیاهی", "example": "شیر جو یا بادام", "effects": [ { "type": "serving", "value": "plant-milk" } ] },
+        { "id": "sugar", "label": "با شکر یا سیروپ", "example": "شیرین‌شده", "effects": [ { "type": "serving", "value": "sugar" }, { "type": "serving", "value": "syrup" } ] } ] },
+      { "id": "q-sweet", "text": "دسر محبوبتان به کدام نزدیک‌تر است؟", "hint": "این سؤال دربارهٔ شیرینی طبیعی قهوه است، نه شکر.", "options": [
+        { "id": "caramel", "label": "کارامل و تافی", "example": "شیرین و گرم", "effects": [ { "type": "family", "id": "sweet-caramel", "state": "prefer" }, { "type": "sensory", "id": "sweetness", "state": "prefer", "target": 7, "tol": 2 } ] },
+        { "id": "fruit", "label": "میوهٔ تازه", "example": "شیرینی آبدار", "effects": [ { "type": "family", "id": "stone-fruit", "state": "prefer" }, { "type": "sensory", "id": "sweetness", "state": "prefer", "target": 6, "tol": 2 } ] },
+        { "id": "dark", "label": "شکلات تلخ یا کیک کاکائو", "example": "کم‌شیرین", "effects": [ { "type": "family", "id": "cocoa", "state": "prefer" }, { "type": "sensory", "id": "sweetness", "state": "prefer", "target": 4, "tol": 2 } ] },
+        { "id": "unsure", "label": "فرقی نمی‌کند", "example": "", "effects": [] } ] },
+      { "id": "q-caffeine", "text": "چقدر کافئین می‌خواهید؟", "hint": "کافئین تقریبی است و به مقدار قهوه و روش دم‌آوری هم بستگی دارد.", "options": [
+        { "id": "low", "label": "کم / دیکف", "example": "", "effects": [ { "type": "caffeineAim", "value": "low" } ] },
+        { "id": "medium", "label": "معمولی", "example": "", "effects": [ { "type": "caffeineAim", "value": "medium" } ] },
+        { "id": "high", "label": "زیاد", "example": "", "effects": [ { "type": "caffeineAim", "value": "high" } ] },
+        { "id": "any", "label": "فرقی نمی‌کند", "example": "", "effects": [ { "type": "caffeineAim", "value": "any" } ] } ] },
+      { "id": "q-ferment", "text": "طعم‌های ترش تخمیری مثل ماست یا کامبوچا را چطور می‌بینید؟", "hint": "برخی فرآوری‌های تجربی این حس را عمداً ایجاد می‌کنند.", "options": [
+        { "id": "love", "label": "جذاب است", "example": "", "effects": [ { "type": "family", "id": "fermented", "state": "prefer" } ] },
+        { "id": "ok", "label": "کمی‌اش اشکالی ندارد", "example": "", "effects": [ { "type": "family", "id": "fermented", "state": "neutral" } ] },
+        { "id": "avoid", "label": "دوست ندارم", "example": "", "effects": [ { "type": "family", "id": "fermented", "state": "avoid" } ] } ] },
+      { "id": "q-occasion", "text": "بیشتر چه زمانی قهوه می‌نوشید؟", "hint": "", "options": [
+        { "id": "morning", "label": "صبح", "example": "", "effects": [ { "type": "occasions", "value": "morning" } ] },
+        { "id": "work", "label": "حین کار", "example": "", "effects": [ { "type": "occasions", "value": "focus" } ] },
+        { "id": "after-meal", "label": "بعد از غذا", "example": "", "effects": [ { "type": "occasions", "value": "after-meal" } ] },
+        { "id": "leisure", "label": "وقت فراغت و چشیدن", "example": "", "effects": [ { "type": "occasions", "value": "leisure" } ] },
+        { "id": "night", "label": "شب", "example": "", "effects": [ { "type": "occasions", "value": "night" } ] } ] },
+      { "id": "q-fruit-type", "text": "کدام میوه را بیشتر دوست دارید؟", "hint": "", "options": [
+        { "id": "berry", "label": "تمشک و توت‌ها", "example": "", "effects": [ { "type": "family", "id": "berry", "state": "prefer" } ] },
+        { "id": "stone", "label": "هلو و زردآلو", "example": "", "effects": [ { "type": "family", "id": "stone-fruit", "state": "prefer" } ] },
+        { "id": "tropical", "label": "انبه و آناناس", "example": "", "effects": [ { "type": "family", "id": "tropical", "state": "prefer" } ] },
+        { "id": "dried", "label": "کشمش و خرما", "example": "", "effects": [ { "type": "family", "id": "dried-fruit", "state": "prefer" } ] },
+        { "id": "none", "label": "میوه در قهوه را دوست ندارم", "example": "", "effects": [ { "type": "family", "id": "berry", "state": "avoid" }, { "type": "family", "id": "tropical", "state": "avoid" } ] } ] },
+      { "id": "q-spice", "text": "عطر ادویه‌هایی مثل دارچین و هل در قهوه؟", "hint": "", "options": [
+        { "id": "yes", "label": "عالی است", "example": "", "effects": [ { "type": "family", "id": "spice", "state": "prefer" } ] },
+        { "id": "neutral", "label": "فرقی نمی‌کند", "example": "", "effects": [ { "type": "family", "id": "spice", "state": "neutral" } ] },
+        { "id": "no", "label": "نه", "example": "", "effects": [ { "type": "family", "id": "spice", "state": "avoid" } ] } ] },
+      { "id": "q-smoky", "text": "حس دودی و برشتهٔ پررنگ؟", "hint": "مثل نان تست تیره یا دود چوب.", "options": [
+        { "id": "yes", "label": "دوست دارم", "example": "", "effects": [ { "type": "family", "id": "roasted-smoky", "state": "prefer" } ] },
+        { "id": "neutral", "label": "کمی خوب است", "example": "", "effects": [ { "type": "family", "id": "roasted-smoky", "state": "neutral" } ] },
+        { "id": "no", "label": "دوست ندارم", "example": "", "effects": [ { "type": "family", "id": "roasted-smoky", "state": "avoid" } ] } ] },
+      { "id": "q-earthy", "text": "طعم‌های خاکی و چوبی؟", "hint": "مثل بوی خاک بعد از باران یا چوب سدر.", "options": [
+        { "id": "yes", "label": "دلنشین است", "example": "", "effects": [ { "type": "family", "id": "earthy-woody", "state": "prefer" } ] },
+        { "id": "neutral", "label": "فرقی نمی‌کند", "example": "", "effects": [] },
+        { "id": "no", "label": "نه", "example": "", "effects": [ { "type": "family", "id": "earthy-woody", "state": "avoid" } ] } ] },
+      { "id": "q-herbal", "text": "حس گیاهی و سبز (مثل ریحان یا چای سبز)؟", "hint": "", "options": [
+        { "id": "yes", "label": "تازه و خوب است", "example": "", "effects": [ { "type": "family", "id": "green-herbal", "state": "prefer" } ] },
+        { "id": "neutral", "label": "فرقی نمی‌کند", "example": "", "effects": [] },
+        { "id": "no", "label": "دوست ندارم", "example": "", "effects": [ { "type": "family", "id": "green-herbal", "state": "avoid" } ] } ] },
+      { "id": "q-tea-wine", "text": "قهوه‌ای که حس چای یا آب انگور قرمز بدهد؟", "hint": "", "options": [
+        { "id": "yes", "label": "جذاب است", "example": "", "effects": [ { "type": "family", "id": "tea-wine", "state": "prefer" } ] },
+        { "id": "neutral", "label": "فرقی نمی‌کند", "example": "", "effects": [] },
+        { "id": "no", "label": "قهوه باید قهوه باشد!", "example": "", "effects": [ { "type": "family", "id": "tea-wine", "state": "avoid" } ] } ] },
+      { "id": "q-aftertaste", "text": "پس‌طعم قهوه چقدر بماند؟", "hint": "", "options": [
+        { "id": "long", "label": "طولانی و ماندگار", "example": "", "effects": [ { "type": "sensory", "id": "aftertaste", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "short", "label": "کوتاه و تمیز", "example": "", "effects": [ { "type": "sensory", "id": "aftertaste", "state": "prefer", "target": 4, "tol": 2 } ] },
+        { "id": "unsure", "label": "فرقی نمی‌کند", "example": "", "effects": [] } ] },
+      { "id": "q-astringency", "text": "حس خشک شدن دهان (مثل چای خیلی دم‌کشیده) اذیتتان می‌کند؟", "hint": "", "options": [
+        { "id": "yes", "label": "بله، اذیت می‌کند", "example": "", "effects": [ { "type": "sensory", "id": "astringency", "state": "avoid", "target": 8, "tol": 2 } ] },
+        { "id": "no", "label": "نه، مشکلی نیست", "example": "", "effects": [] } ] },
+      { "id": "q-smooth", "text": "نرمی و روان بودن چقدر مهم است؟", "hint": "", "options": [
+        { "id": "very", "label": "خیلی مهم", "example": "بدون ضربه و زبری", "effects": [ { "type": "sensory", "id": "smoothness", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "some", "label": "کمی", "example": "", "effects": [ { "type": "sensory", "id": "smoothness", "state": "prefer", "target": 6, "tol": 2 } ] },
+        { "id": "no", "label": "اهمیتی ندارد", "example": "", "effects": [] } ] },
+      { "id": "q-clarity", "text": "ترجیح شما کدام است؟", "hint": "", "options": [
+        { "id": "clear", "label": "طعم‌های جدا و شفاف", "example": "بتوانم میوه‌ها را تشخیص دهم", "effects": [ { "type": "sensory", "id": "clarity", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "round", "label": "یکپارچه و گرد", "example": "یک طعم هماهنگ", "effects": [ { "type": "sensory", "id": "balance", "state": "prefer", "target": 8, "tol": 2 } ] },
+        { "id": "unsure", "label": "نمی‌دانم", "example": "", "effects": [] } ] },
+      { "id": "q-experimental", "text": "قهوه‌های تجربی (بی‌هوازی، اینفیوزد، بشکه‌ای)؟", "hint": "طعم‌های غیرمنتظره و معمولاً گران‌تر.", "options": [
+        { "id": "yes", "label": "می‌خواهم امتحان کنم", "example": "", "effects": [ { "type": "family", "id": "tropical", "state": "prefer" }, { "type": "family", "id": "fermented", "state": "prefer" } ] },
+        { "id": "classic", "label": "کلاسیک بمانیم", "example": "", "effects": [ { "type": "family", "id": "unusual-defect", "state": "avoid" } ] },
+        { "id": "unsure", "label": "نمی‌دانم", "example": "", "effects": [] } ] },
+      { "id": "q-method", "text": "بیشتر با چه وسیله‌ای قهوه درست می‌کنید؟", "hint": "پیش‌فرض برنامه اسپرسوساز نیمه‌اتوماتیک است.", "options": [
+        { "id": "espresso", "label": "اسپرسوساز نیمه‌اتوماتیک", "example": "", "effects": [ { "type": "method", "value": "espresso-semi" } ] },
+        { "id": "moka", "label": "موکاپات", "example": "", "effects": [ { "type": "method", "value": "moka" } ] },
+        { "id": "pourover", "label": "دمی (V60 / کمکس)", "example": "", "effects": [ { "type": "method", "value": "v60" } ] },
+        { "id": "french", "label": "فرنچ‌پرس", "example": "", "effects": [ { "type": "method", "value": "french-press" } ] },
+        { "id": "turkish", "label": "قهوهٔ ترک", "example": "", "effects": [ { "type": "method", "value": "turkish" } ] } ] }
+    ]
+  },
+  "blendGoalProfileLabel": "مطابق پروفایل طعم من",
+  "blendGoals": [{"id": "classic-chocolate", "fa": "اسپرسوی شکلاتی کلاسیک", "description": "بدنهٔ پر، شیرینی کاراملی و اسیدیتهٔ کم؛ طعم آشنای کافه‌ای.", "method": "espresso-semi", "sensory": {"acidity": {"target": 3, "tol": 1.5, "weight": 1}, "body": {"target": 7, "tol": 1.5, "weight": 1}, "sweetness": {"target": 6.5, "tol": 1.5, "weight": 1}, "bitterness": {"target": 5, "tol": 1.5, "weight": 0.6}}, "families": ["cocoa", "nutty", "sweet-caramel"], "robusta": [0, 20]}, {"id": "bright-fruity", "fa": "میوه‌ای و روشن", "description": "اسیدیتهٔ زنده، طعم‌های میوه‌ای و گلی و بدنهٔ سبک؛ مناسب اسپرسوی مدرن و دمی.", "method": "v60", "sensory": {"acidity": {"target": 7.5, "tol": 1.5, "weight": 1}, "body": {"target": 4, "tol": 1.5, "weight": 0.7}, "sweetness": {"target": 6.5, "tol": 1.5, "weight": 0.8}}, "families": ["citrus", "berry", "floral", "stone-fruit"], "robusta": [0, 0]}, {"id": "milk-strong", "fa": "قوی و پرکرما برای نوشیدنی شیری", "description": "بدنهٔ سنگین و تلخی کافی تا از میان شیر عبور کند؛ کمی روبوستا برای کرما.", "method": "espresso-semi", "sensory": {"body": {"target": 8, "tol": 1.5, "weight": 1}, "bitterness": {"target": 6, "tol": 1.5, "weight": 0.8}, "acidity": {"target": 2.5, "tol": 1.5, "weight": 0.8}}, "families": ["cocoa", "nutty", "roasted-smoky"], "robusta": [20, 40]}, {"id": "balanced", "fa": "متعادل و همه‌پسند", "description": "هیچ ویژگی غالب نیست؛ کمی میوه، شیرینی خوب و بدنهٔ متوسط.", "method": "espresso-semi", "sensory": {"acidity": {"target": 4.5, "tol": 1.5, "weight": 1}, "body": {"target": 6, "tol": 1.5, "weight": 1}, "sweetness": {"target": 6.5, "tol": 1.5, "weight": 1}, "bitterness": {"target": 4, "tol": 1.5, "weight": 0.7}}, "families": ["cocoa", "sweet-caramel", "nutty"], "robusta": [0, 20]}, {"id": "high-caffeine", "fa": "پرکافئین (صبح / قبل از ورزش)", "description": "سهم بالای روبوستا برای کافئین بیشتر و بدنهٔ سنگین. کافئین تقریبی است؛ توصیهٔ پزشکی نیست.", "method": "espresso-semi", "sensory": {"body": {"target": 8, "tol": 1.5, "weight": 1}, "acidity": {"target": 2, "tol": 1.5, "weight": 0.6}}, "families": ["cocoa", "nutty"], "robusta": [50, 100]}, {"id": "moka-turkish", "fa": "برای موکاپات و قهوهٔ ترک", "description": "بدنهٔ پر، اسیدیتهٔ کم و طعم‌های شکلاتی و ادویه‌ای؛ کمی روبوستا.", "method": "moka", "sensory": {"body": {"target": 7.5, "tol": 1.5, "weight": 1}, "acidity": {"target": 3, "tol": 1.5, "weight": 0.8}, "bitterness": {"target": 5.5, "tol": 1.5, "weight": 0.7}}, "families": ["cocoa", "nutty", "spice"], "robusta": [10, 30]}],
+  "engine": {
+    "weightsNote": "وزن‌ها درصد هستند و فقط میان مؤلفه‌هایی که برای یک رکورد دادهٔ معلوم دارند دوباره نرمال می‌شوند؛ مؤلفهٔ نامعلوم صفر حساب نمی‌شود.",
+    "weights": { "sensory": 30, "flavor": 20, "method": 15, "attributes": 10, "servingOccasion": 10, "caffeine": 5, "accessibility": 5, "value": 5 },
+    "accessibilityScore": { "easy-access": 1, "limited": 0.7, "online-listed": 0.65, "not-verified": 0.3, "reference-only": 0.1 },
+    "servingRules": {
+      "black": { "families": ["citrus", "berry", "floral", "stone-fruit", "cocoa", "sweet-caramel", "tea-wine"] },
+      "sugar": { "roast": ["medium", "medium-dark", "dark"], "sensory": { "bitterness": [4, 10] } },
+      "dairy-milk": { "roast": ["medium", "medium-dark", "dark"], "families": ["cocoa", "nutty", "sweet-caramel"], "sensory": { "body": [6, 10] } },
+      "plant-milk": { "roast": ["medium", "medium-dark"], "families": ["cocoa", "nutty", "sweet-caramel"], "sensory": { "body": [5, 10] } },
+      "milk-foam": { "roast": ["medium", "medium-dark", "dark"], "families": ["cocoa", "nutty", "sweet-caramel"], "sensory": { "body": [6, 10] } },
+      "syrup": { "roast": ["medium-dark", "dark"], "families": ["cocoa", "sweet-caramel", "nutty"] }
+    },
+    "occasionRules": {
+      "morning": { "caffeine": ["medium", "high", "very-high"], "sensory": { "body": [5, 10] } },
+      "focus": { "caffeine": ["medium", "high", "very-high"] },
+      "after-meal": { "roast": ["medium", "medium-dark", "dark"], "families": ["cocoa", "nutty", "sweet-caramel", "roasted-smoky"] },
+      "afternoon": { "roast": ["light", "medium-light", "medium"], "families": ["citrus", "berry", "floral", "stone-fruit", "tea-wine"] },
+      "night": { "caffeine": ["low"] },
+      "pre-workout": { "caffeine": ["high", "very-high"] },
+      "leisure": { "roast": ["light", "medium-light"], "families": ["floral", "berry", "tropical", "tea-wine", "fermented", "stone-fruit"] }
+    }
+  }
+}

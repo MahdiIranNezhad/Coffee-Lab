@@ -1,0 +1,1057 @@
+{
+  "asOf": "2026-11-27",
+  "sellers": [
+    {
+      "id": "talent-coffee",
+      "name": {
+        "fa": "قهوه تلنت",
+        "en": "Talent Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": "اصفهان، خیابان شیخ صدوق شمالی، کوچه ۳۸، پلاک ۷۰",
+      "accessModes": [
+        "physical-isfahan",
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://talentcoffee.ir",
+      "catalogUrl": "https://talentcoffee.ir/product-category/specialty-coffee/",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Talent Coffee – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "in-person-sales",
+            "online-sales",
+            "roaster"
+          ],
+          "sourceNote": "Page states founded 1397 in Isfahan, in-person purchase and nationwide delivery."
+        },
+        {
+          "sourceName": "Talent Coffee specialty category",
+          "sourceUrl": "https://talentcoffee.ir/product-category/specialty-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "online-sales",
+            "catalog"
+          ],
+          "sourceNote": null
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "sharan-coffee",
+      "name": {
+        "fa": "قهوه شاران (قهوه گستر شاران)",
+        "en": "Sharan Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": "اصفهان، خیابان آتشگاه، چهارراه مظاهری، ساختمان باران",
+      "accessModes": [
+        "physical-isfahan",
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://sharancoffee.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Sharan Coffee – Kenya AA product page",
+          "sourceUrl": "https://sharancoffee.com/product/%D9%82%D9%87%D9%88%D9%87-%DA%A9%D9%86%DB%8C%D8%A7-aa-%D8%B3%DB%8C%D9%86%DA%AF%D9%84-%D8%A7%D9%88%D8%B1%DB%8C%D8%AC%DB%8C%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "online-sales"
+          ],
+          "sourceNote": "Store address on Atashgah St (Isfahan); factory in Nehzatabad food industrial zone, Najafabad–Tiran road."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Store address is published; in-person retail hours were not confirmed. Directory listing does not prove current stock."
+    },
+    {
+      "id": "rostina",
+      "name": {
+        "fa": "قهوه روستینا",
+        "en": "Rostina Coffee"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": "اصفهان، میدان آزادی، مجتمع فراز، طبقه اول",
+      "accessModes": [
+        "physical-isfahan",
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://rostina.ir",
+      "catalogUrl": "https://rostina.ir/shop/",
+      "instagram": "rostina_ghahve",
+      "sourceRecords": [
+        {
+          "sourceName": "Rostina shop",
+          "sourceUrl": "https://rostina.ir/shop/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "online-sales"
+          ],
+          "sourceNote": "Wholesale and retail; address Azadi Sq., Faraz complex."
+        },
+        {
+          "sourceName": "Rostina home (search result)",
+          "sourceUrl": "https://rostina.ir/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "roaster"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Snippet says freshly roasted beans sold wholesale and retail in Isfahan."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Mainly wholesale-oriented. Directory listing does not prove current stock."
+    },
+    {
+      "id": "zipan-coffee",
+      "name": {
+        "fa": "قهوه زیپان",
+        "en": "Zipan Coffee"
+      },
+      "kind": [
+        "importer",
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": "اصفهان، خیابان خلیفه سلطانی، پلاک ۱۲",
+      "accessModes": [
+        "physical-isfahan",
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://zipan.ir",
+      "catalogUrl": "https://zipan.ir/shop/",
+      "instagram": "zipancoffee",
+      "sourceRecords": [
+        {
+          "sourceName": "Zipan – درباره ما",
+          "sourceUrl": "https://zipan.ir/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "in-person-sales",
+            "online-sales",
+            "green-beans"
+          ],
+          "sourceNote": "Physical store Sat–Thu 9:00–16:00; ships nationwide; has a green-bean category."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "roast-coffee-isfahan",
+      "name": {
+        "fa": "کافه رُست",
+        "en": "Roast Coffee (Isfahan)"
+      },
+      "kind": [
+        "cafe"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": "اصفهان، بلوار ماه فروخی، نبش کاج غربی",
+      "accessModes": [
+        "physical-isfahan"
+      ],
+      "deliversToIsfahan": true,
+      "website": null,
+      "catalogUrl": null,
+      "instagram": "roastcoffeee",
+      "sourceRecords": [
+        {
+          "sourceName": "Instagram @roastcoffeee (search result)",
+          "sourceUrl": "https://www.instagram.com/roastcoffeee/",
+          "sourceType": "social-profile",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "beans-sold"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Bio mentions takeaway coffee, coffee beans and accessories; own roasting not confirmed."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Low-confidence lead: evidence is a search snippet of an Instagram bio. Directory listing does not prove current stock."
+    },
+    {
+      "id": "bunas-coffee",
+      "name": {
+        "fa": "قهوه بوناس",
+        "en": "Bunas Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": "نقش جهان",
+      "address": "اصفهان، خیابان باغ گلدسته، مجتمع گلدیس، طبقه سوم، واحد ۳۳۳",
+      "accessModes": [
+        "online-isfahan",
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://bunas.ir",
+      "catalogUrl": "https://bunas.ir/shop/",
+      "instagram": "bunascoffee",
+      "sourceRecords": [
+        {
+          "sourceName": "Bunas shop",
+          "sourceUrl": "https://bunas.ir/shop/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales",
+            "catalog"
+          ],
+          "sourceNote": null
+        },
+        {
+          "sourceName": "Bunas contact (search result)",
+          "sourceUrl": "https://bunas.ir/contact/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "city",
+            "address"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Address: Isfahan, Bagh-e Goldasteh St., Goldis complex, unit 333."
+        },
+        {
+          "sourceName": "Torob shop profile (search result)",
+          "sourceUrl": "https://torob.com/shop/68329/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%88%D9%86%D8%A7%D8%B3/",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "city",
+            "address"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Office address published; walk-in retail not confirmed, so listed as online. Directory listing does not prove current stock."
+    },
+    {
+      "id": "zharik-coffee",
+      "name": {
+        "fa": "قهوه ژاریک",
+        "en": "Zharik Coffee"
+      },
+      "kind": [
+        "online-shop"
+      ],
+      "city": "Isfahan",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-isfahan"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://www.zharikcoffee.ir",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Zharik Coffee home (search result)",
+          "sourceUrl": "https://www.zharikcoffee.ir/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Site could not be fetched (TLS certificate error). Snippet: wholesale coffee distributor in Isfahan."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Wholesale distributor; low-confidence (site not accessible). Directory listing does not prove current stock."
+    },
+    {
+      "id": "kazhvan-coffee",
+      "name": {
+        "fa": "قهوه کژوان",
+        "en": "Kazhvan Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop",
+        "cafe"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://kazhvancoffee.com",
+      "catalogUrl": "https://kazhvancoffee.com/",
+      "instagram": "Kazhvan_coffee",
+      "sourceRecords": [
+        {
+          "sourceName": "Kazhvan home",
+          "sourceUrl": "https://kazhvancoffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "online-sales",
+            "catalog"
+          ],
+          "sourceNote": "Cafe in Tehranpars; factory in Qarchak industrial town."
+        },
+        {
+          "sourceName": "Kazhvan green-bean price list",
+          "sourceUrl": "https://kazhvancoffee.com/%d9%82%db%8c%d9%85%d8%aa-%d8%b9%d9%85%d8%af%d9%87-%d8%af%d8%a7%d9%86%d9%87-%d8%b3%d8%a8%d8%b2-%d9%82%d9%87%d9%88%d9%87-%d8%ae%d8%a7%d9%85/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "green-beans"
+          ],
+          "sourceNote": null
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "mecafe",
+      "name": {
+        "fa": "می‌کافه",
+        "en": "MeCafe"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://mecafe.me",
+      "catalogUrl": "https://mecafe.me/product-tag/single-origin-coffee/",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "MeCafe single-origin tag",
+          "sourceUrl": "https://mecafe.me/product-tag/single-origin-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales",
+            "catalog"
+          ],
+          "sourceNote": "City not stated; 021 phone suggests Tehran (inference)."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "luya-coffee",
+      "name": {
+        "fa": "قهوه لویا",
+        "en": "Luya Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://luyacoffee.com",
+      "catalogUrl": "https://luyacoffee.com/product-category/specialty/",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Luya decaf product page",
+          "sourceUrl": "https://luyacoffee.com/product/decaf-speciality/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "City inferred from 021 phone only."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "black-sugar",
+      "name": {
+        "fa": "بلک شوگر",
+        "en": "Black Sugar"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://blacksugar.shop",
+      "catalogUrl": null,
+      "instagram": "blacksugar.ir",
+      "sourceRecords": [
+        {
+          "sourceName": "Black Sugar – Whiskey Barrel page",
+          "sourceUrl": "https://blacksugar.shop/product/%D9%88%DB%8C%D8%B3%DA%A9%DB%8C-%D8%A8%D8%B1%D9%84",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "No city/address on page."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "coffeestore-ir",
+      "name": {
+        "fa": "کافی استور",
+        "en": "Coffee Store"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://coffeestore.ir",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Coffee Store – India Cherry page",
+          "sourceUrl": "https://coffeestore.ir/product/coffee-indian-cherry-medium-roast/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "online-sales"
+          ],
+          "sourceNote": "Branches in Punak and Vanak, Tehran."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "hengam-coffee",
+      "name": {
+        "fa": "قهوه هنگام",
+        "en": "Hengam Coffee"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://hengamcoffee.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Hengam – India Cherry page",
+          "sourceUrl": "https://hengamcoffee.com/product/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D8%B1%D9%88%D8%A8%D9%88%D8%B3%D8%AA%D8%A7-%DA%86%D8%B1%DB%8C-%D9%87%D9%86%D8%AF/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "address",
+            "online-sales"
+          ],
+          "sourceNote": "City inferred from 021 phone and Tehran shipping offer."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "bonmano",
+      "name": {
+        "fa": "بن مانو",
+        "en": "Bon Mano"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://www.bonmano.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Bon Mano – Sumatra page",
+          "sourceUrl": "https://www.bonmano.com/product/sumatra/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "online-sales"
+          ],
+          "sourceNote": "Address on Mirdamad Blvd, Tehran."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "coffekala",
+      "name": {
+        "fa": "کافی کالا",
+        "en": "Coffee Kala"
+      },
+      "kind": [
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://coffekala.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Coffee Kala – hazelnut beans page",
+          "sourceUrl": "https://coffekala.com/product/%D9%82%D9%87%D9%88%D9%87-%D8%AF%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%DB%8C%DA%A9%D8%A7-%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%D9%81%D9%86%D8%AF%D9%82%DB%8C/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "City not stated."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "melo-coffee",
+      "name": {
+        "fa": "قهوه ملو",
+        "en": "Melo Coffee"
+      },
+      "kind": [
+        "roaster",
+        "online-shop",
+        "cafe"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://www.melocoffee.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Melo – Turkish coffee category",
+          "sourceUrl": "https://www.melocoffee.com/product-category/melo-products/turkish-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "online-sales"
+          ],
+          "sourceNote": "Tehran branches; nationwide shipping."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "mooratoos",
+      "name": {
+        "fa": "موراتوس",
+        "en": "Mooratoos"
+      },
+      "kind": [
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://mooratoos.ir",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Mooratoos – illy products",
+          "sourceUrl": "https://mooratoos.ir/products/151/%D9%82%D9%87%D9%88%D9%87+%D8%A7%DB%8C%D9%84%DB%8C+illy",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Imported-brand retailer; city not stated (021 phone)."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "se-mim-coffee",
+      "name": {
+        "fa": "قهوه سه میم",
+        "en": "3mim Coffee"
+      },
+      "kind": [
+        "online-shop",
+        "cafe"
+      ],
+      "city": "Shiraz",
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://3mim1.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "3mim – Kimbo Barista Intenso page",
+          "sourceUrl": "https://3mim1.com/products/view/22175/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%DA%A9%DB%8C%D9%85%D8%A8%D9%88-%D8%A8%D8%A7%D8%B1%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A7%DB%8C%D9%86%D8%AA%D9%86%D8%B3%D9%88-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "online-sales"
+          ],
+          "sourceNote": "Shiraz store/cafe; ships to other cities."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "emalls",
+      "name": {
+        "fa": "ایمالز",
+        "en": "Emalls"
+      },
+      "kind": [
+        "marketplace"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://emalls.ir",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Emalls – Lavazza Super Crema",
+          "sourceUrl": "https://emalls.ir/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA_%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D9%84%D8%A7%D9%88%D8%A7%D8%B2%D8%A7-%D8%B3%D9%88%D9%BE%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7-Super-Crema-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C~id~3911634",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence"
+          ],
+          "sourceNote": "Price-comparison aggregator, not a seller itself."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Price-comparison site aggregating other shops. Directory listing does not prove current stock."
+    },
+    {
+      "id": "digikala",
+      "name": {
+        "fa": "دیجی‌کالا",
+        "en": "Digikala"
+      },
+      "kind": [
+        "marketplace"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://www.digikala.com",
+      "catalogUrl": "https://www.digikala.com/search/category-coffee/",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Digikala coffee category (search result)",
+          "sourceUrl": "https://www.digikala.com/search/category-coffee/",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Snippet names Lavazza, Nestlé, Bon Mano, Starbucks among brands."
+        },
+        {
+          "sourceName": "Digikala illy brand page (search result)",
+          "sourceUrl": "https://www.digikala.com/brand/illy/",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. illy Classico 250 g beans shown as 'در حال تامین' (being restocked)."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "nanjun-coffee",
+      "name": {
+        "fa": "قهوه ننجون",
+        "en": "Nanjun Coffee"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://nanjuncoffee.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Nanjun – India Cherry (search result)",
+          "sourceUrl": "https://nanjuncoffee.com/product/%D8%AF%D8%A7%D9%86-%D9%82%D9%87%D9%88%D9%87-%D8%B1%D9%88%D8%A8%D9%88%D8%B3%D8%AA%D8%A7-%DA%86%D8%B1%DB%8C-%D9%87%D9%86%D8%AF-%D9%86%D9%86%D8%AC%D9%88%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "gamadrop",
+      "name": {
+        "fa": "برشته کاری قهوه گاما دراپ",
+        "en": "Gamadrop Coffee Roasting"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://gamadrop.coffee",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Gamadrop – Panama Geisha (search result)",
+          "sourceUrl": "https://gamadrop.coffee/product/%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D9%BE%D8%A7%D9%86%D8%A7%D9%85%D8%A7-%DA%AF%DB%8C%D8%B4%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "blackcoffeepad",
+      "name": {
+        "fa": "بلک کافی",
+        "en": "Black Coffee"
+      },
+      "kind": [
+        "online-shop",
+        "roaster"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://blackcoffeepad.com",
+      "catalogUrl": "https://blackcoffeepad.com/shop/2990-coffee-beans/",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Black Coffee – coffee beans (search result)",
+          "sourceUrl": "https://blackcoffeepad.com/shop/2990-coffee-beans/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales",
+            "green-beans"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "coffeesell",
+      "name": {
+        "fa": "کافی سل",
+        "en": "Coffeesell"
+      },
+      "kind": [
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://coffeesell.ir",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Coffeesell – Ethiopia Yirgacheffe (search result)",
+          "sourceUrl": "https://coffeesell.ir/product/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D8%A7%D8%AA%DB%8C%D9%88%D9%BE%DB%8C-%DB%8C%D8%B1%DA%AF%D8%A7%DA%86%D9%81-%D8%B3%DB%8C%D9%86%DA%AF%D9%84-%D8%A7%D9%88%D8%B1%D8%AC%DB%8C%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "bonalhayat",
+      "name": {
+        "fa": "بن الحیات",
+        "en": "Bon al-Hayat"
+      },
+      "kind": [
+        "roaster",
+        "online-shop"
+      ],
+      "city": null,
+      "country": "Iran",
+      "neighborhood": null,
+      "address": null,
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": true,
+      "website": "https://bonalhayat.com",
+      "catalogUrl": null,
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Bon al-Hayat – Tanzania PB (search result)",
+          "sourceUrl": "https://bonalhayat.com/product/%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%A7%D9%86%D8%B2%D8%A7%D9%86%DB%8C%D8%A7-%D9%BE%DB%8C-%D8%A8%DB%8C/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "online-sales"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Directory listing does not prove current stock."
+    },
+    {
+      "id": "seyedmohammad",
+      "name": {
+        "fa": "سیدمحمد (فروش عمده قهوه)",
+        "en": "Seyed Mohammad (wholesale)"
+      },
+      "kind": [
+        "online-shop"
+      ],
+      "city": "Tehran",
+      "country": "Iran",
+      "neighborhood": "Sattarkhan",
+      "address": "تهران، ستارخان، پاساژ توحید، واحد ۱۰۱",
+      "accessModes": [
+        "online-national"
+      ],
+      "deliversToIsfahan": null,
+      "website": "https://seyedmohammad.com",
+      "catalogUrl": "https://seyedmohammad.com/wholesale",
+      "instagram": null,
+      "sourceRecords": [
+        {
+          "sourceName": "Seyed Mohammad – wholesale list",
+          "sourceUrl": "https://seyedmohammad.com/wholesale",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "existence",
+            "city",
+            "address",
+            "online-sales",
+            "catalog"
+          ],
+          "sourceNote": "Daily wholesale list for cafés/businesses; says prices come directly from importers and sacks are “roasted at origin”. Lists grade, process and roast per item. Not a roaster."
+        }
+      ],
+      "lastChecked": "2026-11-27",
+      "note": "Wholesale reseller used only as availability/alias evidence. Directory listing does not prove current stock."
+    }
+  ]
+}

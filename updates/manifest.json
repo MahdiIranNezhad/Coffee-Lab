@@ -1,0 +1,8 @@
+{
+  "catalogVersion": "2026.11.27-1",
+  "publishedAt": "2026-11-27",
+  "source": "Coffee Lab — example manifest (edit catalogUrl to your own hosted catalog.json)",
+  "summary": "نمونهٔ مانیفست. برای استفاده، catalog.json را روی میزبانی با هدر CORS (Access-Control-Allow-Origin: *) قرار دهید و catalogUrl را تغییر دهید.",
+  "catalogUrl": "https://example.com/coffee-lab/catalog.json",
+  "checksum": null
+}

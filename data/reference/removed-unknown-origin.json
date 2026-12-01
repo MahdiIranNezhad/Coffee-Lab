@@ -1,0 +1,2145 @@
+{
+  "note": "Records removed on 2026-11-28 at the user's request because their origin country is unknown. Kept here for possible restoration; not loaded by the app.",
+  "removedFrom": "2026.11.27-2",
+  "products": [
+    {
+      "id": "honey-process-arabica",
+      "name": {
+        "fa": "عربیکای فرآوری هانی (عسلی)",
+        "en": "Honey-processed Arabica"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "single-origin-arabica",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": "honey",
+        "detail": "Origins seen: Ecuador, Ethiopia, Costa Rica."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "stone-fruit",
+        "cocoa",
+        "citrus",
+        "floral",
+        "sweet-caramel"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "گیلاس",
+        "شکلات شیرین",
+        "آلبالو",
+        "پرتقال",
+        "رز",
+        "آلو",
+        "عسل",
+        "شکر قهوه‌ای"
+      ],
+      "sensory": {},
+      "recommendedMethods": [
+        "espresso-semi"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 4 فروشنده، از جمله 1 فروشنده اصفهانی. لویا، بوناس (اصفهان)، بلک‌شوگر، تی‌دی‌اس. این دسته بر اساس روش فرآوری است، نه کشور. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.3,
+        "note": "Luya's Ecuador Honey starting price is ~3x its Huila. Approximate."
+      },
+      "classification": {
+        "commercialType": "specialty",
+        "certifications": []
+      },
+      "sellerIds": [
+        "luya-coffee",
+        "bunas-coffee",
+        "black-sugar"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Luya – قهوه هانی اکوادور اسپشیالیتی",
+          "sourceUrl": "https://luyacoffee.com/product/ecuador-honey-speciality/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "process",
+            "variety",
+            "roast",
+            "recommendedMethods"
+          ],
+          "sourceNote": "Ecuador, Bourbon & Caturra, honey, medium; 'گیلاس و شکلات شیرین'; first-crack notes آلبالو، پرتقال، رز، آلو، عسل، شکر قهوه ای; suggested as single-origin espresso."
+        },
+        {
+          "sourceName": "Bunas specialty category",
+          "sourceUrl": "https://bunas.ir/product-category/specialty-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Ethiopia Honey Chala Specialty' (name suggests honey)."
+        },
+        {
+          "sourceName": "Black Sugar – related products",
+          "sourceUrl": "https://blacksugar.shop/product/%D9%88%DB%8C%D8%B3%DA%A9%DB%8C-%D8%A8%D8%B1%D9%84",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Mabuno Honey' listed (details not shown)."
+        },
+        {
+          "sourceName": "TDS Roastery – Costa Rica Villa Sarchi Honey",
+          "sourceUrl": "https://www.tdsroastery.com/products/costa-rica-tarrazu-villa-sarchi-honey-250g",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Out of stock."
+        },
+        {
+          "sourceName": "Perfect Daily Grind – Yellow, red & black honey",
+          "sourceUrl": "https://perfectdailygrind.com/2017/02/yellow-red-black-honey-processed-coffees-whats-the-difference/",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "process"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Honey colours reflect how much mucilage is left during drying."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.45,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "قهوه هانی",
+        "فرآوری عسلی",
+        "Honey Process",
+        "Yellow Honey",
+        "Red Honey",
+        "Black Honey"
+      ],
+      "searchTerm": "قهوه فرآوری هانی",
+      "buyingTips": "رنگ هانی (زرد، قرمز، مشکی) میزان لایه چسبناک باقی‌مانده روی دانه هنگام خشک‌کردن را نشان می‌دهد؛ کشور مبدأ را بپرسید (اغلب کاستاریکا یا آمریکای مرکزی). برای دمی رست روشن تا مدیوم بخواهید."
+    },
+    {
+      "id": "anaerobic-fermented",
+      "name": {
+        "fa": "قهوه آنروبیک / تخمیر کنترل‌شده",
+        "en": "Anaerobic / controlled-fermentation coffee"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "experimental",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": "anaerobic",
+        "detail": "Variants seen: natural anaerobic, washed anaerobic, lactobacillus anaerobic."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "floral",
+        "citrus",
+        "sweet-caramel",
+        "cocoa",
+        "grain-bread",
+        "stone-fruit"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "یاسمن",
+        "پرتقال",
+        "کارامل",
+        "کاکائو نیبس",
+        "گریپ‌فروت",
+        "مالت",
+        "سیب قرمز",
+        "زردآلو",
+        "شکلات تلخ"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "physical-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 4 فروشنده، از جمله 1 فروشنده اصفهانی. می‌کافه، تلنت (اصفهان)، آن‌اند‌آن، گاما دراپ؛ بیشتر لیستینگ‌ها ناموجود بودند. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "very-expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.35,
+        "note": "MeCafe Leopard and Talent Gesha Spirits priced at the top of their pages. Approximate."
+      },
+      "classification": {
+        "commercialType": "specialty",
+        "certifications": []
+      },
+      "sellerIds": [
+        "mecafe",
+        "talent-coffee",
+        "gamadrop"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "MeCafe single-origin tag",
+          "sourceUrl": "https://mecafe.me/product-tag/single-origin-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "process"
+          ],
+          "sourceNote": "Ethiopia Yirgacheffe natural anaerobic (out of stock); Colombia Caturra Leopard lactobacillus anaerobic (out of stock)."
+        },
+        {
+          "sourceName": "Talent specialty category",
+          "sourceUrl": "https://talentcoffee.ir/product-category/specialty-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "process",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Colombia Gesha Spirits anaerobic washed; jasmine, orange (out of stock)."
+        },
+        {
+          "sourceName": "On and On – Costa Rica Tarrazú",
+          "sourceUrl": "https://onandonroastery.com/product/%DA%A9%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%A7%D8%B1%D8%A7%D8%B2%D9%88/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Anaerobic natural; caramel, cacao nibs, grapefruit, malt."
+        },
+        {
+          "sourceName": "Gamadrop – Guatemala Antigua",
+          "sourceUrl": "https://gamadrop.coffee/product/%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%DA%AF%D9%88%D8%A7%D8%AA%D9%85%D8%A7%D9%84%D8%A7-%D8%A2%D9%86%D8%AA%DB%8C%DA%AF%D9%88%D8%A7/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Anaerobic natural; red apple, apricot, dark chocolate."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.4,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "آنروبیک",
+        "آن‌اروبیک",
+        "تخمیر کنترل‌شده",
+        "Anaerobic Natural",
+        "Anaerobic Washed",
+        "Double Anaerobic"
+      ],
+      "searchTerm": "قهوه آنروبیک",
+      "buyingTips": "طعم‌های بسیار میوه‌ای یا شرابی این قهوه‌ها از تخمیر می‌آید؛ کشور، واریته و نوع فرآوری (نچرال یا شسته آنروبیک) را بپرسید. معمولاً برای دمی با رست روشن فروخته می‌شوند."
+    },
+    {
+      "id": "barrel-aged-infused",
+      "name": {
+        "fa": "قهوه بشکه‌ای (بارل ایجد)",
+        "en": "Barrel-aged coffee"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "experimental",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [
+        "Pink Bourbon"
+      ],
+      "process": {
+        "id": "other",
+        "detail": "Honey process then rested in ex-whiskey oak barrels."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "tea-wine",
+        "dried-fruit",
+        "sweet-caramel",
+        "cocoa",
+        "earthy-woody"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "ویسکی",
+        "انگور",
+        "شکر سیاه",
+        "کشمش",
+        "کاکائو",
+        "چوب بلوط"
+      ],
+      "sensory": {},
+      "recommendedMethods": [
+        "v60"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 1 فروشنده، بدون فروشنده اصفهانی. فقط بلک‌شوگر؛ در تاریخ بررسی ناموجود. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "very-expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.3,
+        "note": "Black Sugar price per 150 g above its other complex coffees. Approximate."
+      },
+      "classification": {
+        "commercialType": "specialty",
+        "certifications": []
+      },
+      "sellerIds": [
+        "black-sugar"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Black Sugar – قهوه تخصصی ویسکی بارل",
+          "sourceUrl": "https://blacksugar.shop/product/%D9%88%DB%8C%D8%B3%DA%A9%DB%8C-%D8%A8%D8%B1%D9%84",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "process",
+            "variety",
+            "recommendedMethods"
+          ],
+          "sourceNote": "Colombia Huila, Finca Renacer, Pink Bourbon; Honey Barrel (aged in ex-whiskey oak barrels, 0% alcohol); 'ویسکی، انگور، شکر سیاه، کشمش، کاکائو'; V60 recipe; ناموجود."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.45,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "قهوه بشکه‌ای",
+        "بارل ایجد",
+        "Barrel Aged Coffee",
+        "Whiskey Barrel Coffee"
+      ],
+      "searchTerm": "قهوه بارل ایجد",
+      "buyingTips": "بپرسید طعم از نگهداری دانه سبز در بشکه است یا از افزودن اسانس (Infused)؛ این دو با هم فرق دارند. معمولاً کمیاب و گران است."
+    },
+    {
+      "id": "carbonic-maceration",
+      "name": {
+        "fa": "قهوه کربنیک مسریشن",
+        "en": "Carbonic-maceration coffee"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "experimental",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": "carbonic-maceration",
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [],
+      "flavorFamiliesCompleteness": "unknown",
+      "sensoryNotes": [],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "not-verified",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "فقط یک لیستینگ ناموجود از نتیجه جستجو."
+      },
+      "valueLabel": {
+        "level": "unknown",
+        "asOf": null,
+        "confidence": 0,
+        "note": null
+      },
+      "classification": {
+        "commercialType": "specialty",
+        "certifications": []
+      },
+      "sellerIds": [
+        "gamadrop"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Gamadrop – Panama Geisha",
+          "sourceUrl": "https://gamadrop.coffee/product/%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D9%BE%D8%A7%D9%86%D8%A7%D9%85%D8%A7-%DA%AF%DB%8C%D8%B4%D8%A7/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "process"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Panama Geisha, carbonic maceration, 1700 m; out of stock."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.25,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "کربنیک مسریشن",
+        "Carbonic Maceration",
+        "CM Process"
+      ],
+      "searchTerm": "قهوه کربنیک مسریشن",
+      "buyingTips": "فرآوری تخمیری آزمایشی است و در ایران به‌ندرت موجود است؛ کشور و واریته را بپرسید و برای دمی رست روشن بخواهید."
+    },
+    {
+      "id": "decaf-arabica",
+      "name": {
+        "fa": "قهوه بدون کافئین (دیکاف) عربیکا",
+        "en": "Decaf Arabica"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "decaf",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": "decaf",
+        "detail": "Methods seen: Swiss Water, ethyl acetate (sugarcane), Mountain Water. Origins: Colombia, Peru, Mexico."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "cocoa",
+        "tea-wine",
+        "sweet-caramel",
+        "spice"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "میوه‌ای",
+        "شکلات",
+        "چای سبز",
+        "عسل",
+        "دارچین"
+      ],
+      "sensory": {
+        "caffeine": {
+          "range": [
+            0,
+            1
+          ],
+          "evidenceType": "vendor-claimed",
+          "confidence": 0.5,
+          "note": "Luya 'کافئین بسیار پایین'; Bunas 'very low caffeine'."
+        }
+      },
+      "recommendedMethods": [
+        "espresso-semi",
+        "v60"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "low",
+        "evidenceType": "vendor-claimed"
+      },
+      "availability": {
+        "status": "easy-access",
+        "accessModes": [
+          "physical-isfahan",
+          "online-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 7 فروشنده، از جمله 2 فروشنده اصفهانی. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.4,
+        "note": "Luya decaf starting price ~3x its Huila; illy decaf above illy Classico."
+      },
+      "classification": {
+        "commercialType": "specialty",
+        "certifications": []
+      },
+      "sellerIds": [
+        "talent-coffee",
+        "bunas-coffee",
+        "luya-coffee",
+        "black-sugar",
+        "mooratoos",
+        "seyedmohammad"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Luya – قهوه اسپشیالیتی بدون کافئین",
+          "sourceUrl": "https://luyacoffee.com/product/decaf-speciality/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "process",
+            "roast",
+            "recommendedMethods",
+            "caffeine"
+          ],
+          "sourceNote": "100% arabica, Swiss Water, medium; 'عطر و طعم میوه ای و شکلات'; 'کافئین بسیار پایین'; espresso and brewed. Luya also lists Peru and Colombia decaf and a half-caf."
+        },
+        {
+          "sourceName": "Talent specialty category",
+          "sourceUrl": "https://talentcoffee.ir/product-category/specialty-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Colombia Condor decaf, ethyl acetate; chocolate, green tea, honey, cinnamon."
+        },
+        {
+          "sourceName": "Bunas – Condor Colombia decaf",
+          "sourceUrl": "https://bunas.ir/product/decaf-specialty/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "process"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Swiss Water; very low caffeine."
+        },
+        {
+          "sourceName": "Black Sugar – Colombia decaf",
+          "sourceUrl": "https://blacksugar.shop/product/%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%D8%AF%DB%8C%DA%A9%D9%81-%D8%A8%D8%AF%D9%88%D9%86-%DA%A9%D8%A7%D9%81%D8%A6%DB%8C%D9%86",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Huila Caturra; chocolate, honey, fresh green tea, cinnamon."
+        },
+        {
+          "sourceName": "Mooratoos – illy decaf beans 250 g",
+          "sourceUrl": "https://mooratoos.ir/products/151/%D9%82%D9%87%D9%88%D9%87+%D8%A7%DB%8C%D9%84%DB%8C+illy",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "illy decaffeinated whole bean, in stock."
+        },
+        {
+          "sourceName": "Coffee Shiraz – decaf",
+          "sourceUrl": "https://coffeeshiraz.ir/product/%D9%82%D9%87%D9%88%D9%87-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%DA%A9%D8%A7%D9%81%D8%A6%DB%8C%D9%86/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "process",
+            "roast"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Swiss Water, medium."
+        },
+        {
+          "sourceName": "Seyed Mohammad – wholesale list (Tehran)",
+          "sourceUrl": "https://seyedmohammad.com/wholesale",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "aliases",
+            "process"
+          ],
+          "sourceNote": "Opened (directly or via a fetched category/price list) on 2026-11-27. “دی‌کف سوییس‌واتر / مانتین‌واتر · Decaf SW / MW”, medium."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.55,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "دیکاف",
+        "دی کف",
+        "قهوه بدون کافئین",
+        "دی‌کف سوییس‌واتر",
+        "قهوه دیکف تخصصی کلمبیا",
+        "Decaf",
+        "Swiss Water Decaf",
+        "Mountain Water Decaf"
+      ],
+      "searchTerm": "دانه قهوه بدون کافئین دیکاف",
+      "buyingTips": "روش کافئین‌زدایی (سوئیس واتر، ماونتن واتر یا روش‌های دیگر) و کشور مبدأ را بپرسید. دیکاف کاملاً بی‌کافئین نیست و مقدار کمی کافئین دارد."
+    },
+    {
+      "id": "flavored-coffee-beans",
+      "name": {
+        "fa": "دانه قهوه طعم‌دار (فندق، کارامل، وانیل)",
+        "en": "Flavored coffee beans (hazelnut, caramel, vanilla)"
+      },
+      "brand": null,
+      "recordType": "single-origin",
+      "categoryGroup": "flavored",
+      "species": [
+        "arabica"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": "Flavour added after roasting; base beans Colombian arabica at Coffee Kala."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "nutty",
+        "sweet-caramel"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "فندق",
+        "کارامل",
+        "وانیل"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": null,
+        "evidenceType": "unknown"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 2 فروشنده، بدون فروشنده اصفهانی. کافی‌کالا و کافیلو. افزودنی طعم‌دهنده است، نه نت طبیعی دانه. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "unknown",
+        "asOf": null,
+        "confidence": 0,
+        "note": null
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "coffekala"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Coffee Kala – قهوه دان عربیکا کلمبیا فندقی",
+          "sourceUrl": "https://coffekala.com/product/%D9%82%D9%87%D9%88%D9%87-%D8%AF%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%DB%8C%DA%A9%D8%A7-%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%D9%81%D9%86%D8%AF%D9%82%DB%8C/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Colombian arabica beans, hazelnut flavour, 250 g; whether flavouring is natural or artificial not disclosed."
+        },
+        {
+          "sourceName": "Coffee Kala – قهوه دان عربیکا کلمبیا کاراملی",
+          "sourceUrl": "https://coffekala.com/product/%D9%82%D9%87%D9%88%D9%87-%D8%AF%D8%A7%D9%86-%D8%B9%D8%B1%D8%A8%DB%8C%DA%A9%D8%A7-%DA%A9%D9%84%D9%85%D8%A8%DB%8C%D8%A7-%DA%A9%D8%A7%D8%B1%D8%A7%D9%85%D9%84%DB%8C/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Caramel and vanilla versions also listed."
+        },
+        {
+          "sourceName": "Coffilo – flavored coffee",
+          "sourceUrl": "http://coffilo.com/product/%D9%BE%D9%88%D8%AF%D8%B1-%D9%82%D9%87%D9%88%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A7%D9%85%D9%84/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Hazelnut and caramel flavoured coffee listings."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.45,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "قهوه طعم‌دار",
+        "قهوه فندقی",
+        "قهوه کاراملی",
+        "قهوه وانیلی",
+        "Flavored Coffee Beans"
+      ],
+      "searchTerm": "دانه قهوه طعم دار فندق",
+      "buyingTips": "طعم از اسانس افزوده است نه خود دانه؛ نوع اسانس و پایه قهوه (عربیکا یا ترکیبی) را بپرسید. بهتر است آسیاب جداگانه داشته باشید چون بوی اسانس در آسیاب می‌ماند."
+    },
+    {
+      "id": "turkish-coffee-spiced",
+      "name": {
+        "fa": "قهوه ترک با هل / ادویه",
+        "en": "Turkish coffee with cardamom / spices"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "flavored",
+      "species": [
+        "arabica",
+        "robusta"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": "Sold pre-ground (very fine)."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "spice"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "هل",
+        "دارچین"
+      ],
+      "sensory": {},
+      "recommendedMethods": [
+        "turkish"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": null,
+        "evidenceType": "unknown"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 2 فروشنده، بدون فروشنده اصفهانی. ملو و لامیز (خوش‌کالا). به صورت پودر فروخته می‌شود، نه دان. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "unknown",
+        "asOf": null,
+        "confidence": 0,
+        "note": null
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "melo-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Melo – Turkish coffee category",
+          "sourceUrl": "https://www.melocoffee.com/product-category/melo-products/turkish-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "roast"
+          ],
+          "sourceNote": "'قهوه ترک با رایحه هل و دارچین' 250 g, ground, medium."
+        },
+        {
+          "sourceName": "Khoshkala – Turkish coffee search",
+          "sourceUrl": "https://khoshkala.com/search/turk-coffee",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Lamiz Turkish coffee with cardamom: 30% arabica / 70% robusta, India."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.4,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "قهوه ترک هل‌دار",
+        "قهوه ترک با هل",
+        "Turkish Coffee with Cardamom"
+      ],
+      "searchTerm": "قهوه ترک هل دار",
+      "buyingTips": "معمولاً به‌صورت پودر آماده فروخته می‌شود؛ تاریخ تولید یا آسیاب را چک کنید و بپرسید هل طبیعی است یا اسانس."
+    },
+    {
+      "id": "espresso-blend-100-arabica",
+      "name": {
+        "fa": "ترکیب ۱۰۰٪ عربیکا",
+        "en": "Espresso blend — 100% Arabica"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "espresso-blend",
+      "species": [
+        "arabica"
+      ],
+      "speciesShare": {
+        "arabica": 100
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "light",
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "cocoa"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "شکلاتی"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "easy-access",
+        "accessModes": [
+          "physical-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 4 فروشنده، از جمله 3 فروشنده اصفهانی. روستینا، زیپان و تلنت (اصفهان)، کژوان. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "mid-range",
+        "asOf": "2026-11-27",
+        "confidence": 0.4,
+        "note": "Most expensive house blend at Zipan/Kazhvan but below specialty single origins."
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "kazhvan-coffee",
+        "rostina",
+        "zipan-coffee",
+        "talent-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Kazhvan home",
+          "sourceUrl": "https://kazhvancoffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "roast",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Starry Night / Light Night (light roast) / Dream Night (chocolate) 100% arabica; medium roast mixes with 'شکلاتی' profile."
+        },
+        {
+          "sourceName": "Rostina shop",
+          "sourceUrl": "https://rostina.ir/shop/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'قهوه 100درصد عربیکا اعلا'."
+        },
+        {
+          "sourceName": "Zipan – درباره ما",
+          "sourceUrl": "https://zipan.ir/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Arabica 100%' in price ticker."
+        },
+        {
+          "sourceName": "Talent – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'ترکیب زرد': 100% arabica."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.55,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "میکس ۱۰۰٪ عربیکا",
+        "میکس 100 عربیکا",
+        "اسپرسو ۱۰۰ عربیکا",
+        "ترکیب ۱۰۰ درصد عربیکا",
+        "100% Arabica Blend"
+      ],
+      "searchTerm": "قهوه میکس ۱۰۰ درصد عربیکا",
+      "buyingTips": "خاستگاه‌های ترکیب را بپرسید (برزیل معمولاً پایه است)؛ کافئین و کرمای کمتری از ترکیب‌های روبوستادار دارد. برای اسپرسو رست مدیوم بخواهید و تاریخ رست را چک کنید."
+    },
+    {
+      "id": "espresso-blend-50-50",
+      "name": {
+        "fa": "ترکیب ۵۰/۵۰ عربیکا–روبوستا",
+        "en": "Espresso blend — 50/50 Arabica/Robusta"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "espresso-blend",
+      "species": [
+        "arabica",
+        "robusta"
+      ],
+      "speciesShare": {
+        "arabica": 50,
+        "robusta": 50
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "cocoa"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "شکلاتی"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "vendor-claimed"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "physical-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 4 فروشنده، از جمله 2 فروشنده اصفهانی. تلنت و زیپان (اصفهان)، کژوان، کیمبو در کافی‌سل (ناموجود). فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "economical",
+        "asOf": "2026-11-27",
+        "confidence": 0.4,
+        "note": "Below 100% arabica blends on Zipan/Kazhvan price ladders."
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "talent-coffee",
+        "zipan-coffee",
+        "kazhvan-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Talent – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'ترکیب سفید': 50/50."
+        },
+        {
+          "sourceName": "Zipan – درباره ما",
+          "sourceUrl": "https://zipan.ir/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Mix 50 Arabica / 50 Robusta'."
+        },
+        {
+          "sourceName": "Kazhvan home",
+          "sourceUrl": "https://kazhvancoffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "'50 Arabica' and 'Aromatic 50% Arabica' (medium caffeine); mixes medium roast, 'شکلاتی'."
+        },
+        {
+          "sourceName": "Coffeesell – Kimbo Premium 1 kg",
+          "sourceUrl": "https://coffeesell.ir/product/%D9%82%D9%87%D9%88%D9%87-%DA%A9%DB%8C%D9%85%D8%A8%D9%88-%D9%BE%D8%B1%D9%85%DB%8C%D9%88%D9%85-1%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Kimbo Premium 50/50 (out of stock, ~1.5 years old)."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "blend-role"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.5,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "میکس ۵۰/۵۰",
+        "میکس 50-50",
+        "میکس 50 عربیکا",
+        "ترکیب نیمه عربیکا نیمه روبوستا",
+        "50/50 Arabica Robusta"
+      ],
+      "searchTerm": "قهوه میکس ۵۰ ۵۰ عربیکا روبوستا",
+      "buyingTips": "خاستگاه هر بخش را بپرسید (مثلاً برزیل سانتوس + روبوستای اوگاندا یا هند). نسبت به ترکیب‌های عربیکا غالب تلخ‌تر و پرکافئین‌تر است؛ رست مدیوم برای اسپرسو و موکاپات."
+    },
+    {
+      "id": "espresso-blend-robusta-dominant",
+      "name": {
+        "fa": "ترکیب روبوستا غالب (۷۰–۸۰٪ روبوستا)",
+        "en": "Espresso blend — Robusta-dominant (70–80% Robusta)"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "espresso-blend",
+      "species": [
+        "arabica",
+        "robusta"
+      ],
+      "speciesShare": {
+        "arabica": 30,
+        "robusta": 70
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "cocoa",
+        "nutty"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "شکلاتی",
+        "فندق",
+        "بادام",
+        "شکلات ملایم"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "high",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "easy-access",
+        "accessModes": [
+          "physical-isfahan",
+          "online-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 5 فروشنده، از جمله 3 فروشنده اصفهانی. تلنت، زیپان و بوناس (اصفهان)، کژوان، فیجیکس. نمونه ۳۰/۷۰؛ ۲۰/۸۰ هم رایج است. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "economical",
+        "asOf": "2026-11-27",
+        "confidence": 0.45,
+        "note": "Second-cheapest tier on Zipan/Kazhvan/Bunas price ladders."
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "talent-coffee",
+        "zipan-coffee",
+        "kazhvan-coffee",
+        "bunas-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Talent – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'ترکیب آبی': 20/80 robusta."
+        },
+        {
+          "sourceName": "Zipan – درباره ما",
+          "sourceUrl": "https://zipan.ir/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Mix 30 Arabica / 70 Robusta'."
+        },
+        {
+          "sourceName": "Kazhvan home",
+          "sourceUrl": "https://kazhvancoffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "roast",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Flick 70% robusta, Strong 80% robusta, VIP 70 Robusta; medium roast, 'شکلاتی'."
+        },
+        {
+          "sourceName": "Bunas shop",
+          "sourceUrl": "https://bunas.ir/shop/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "70R/30A and 80R/20A blends."
+        },
+        {
+          "sourceName": "Figix – 70% robusta / 30% arabica",
+          "sourceUrl": "https://figix.ir/product/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-70%D9%AA-%D8%B1%D9%88%D8%A8%D9%88%D8%B3%D8%AA%D8%A7-30%D9%AA-%D8%B9%D8%B1%D8%A8%DB%8C%DA%A9%D8%A7/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Hazelnut, almond, mild chocolate; medium roast."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine",
+            "blend-role"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.55,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "میکس ۷۰ روبوستا",
+        "میکس ۸۰ روبوستا",
+        "میکس 70 روبوستا",
+        "۳۰ عربیکا ۷۰ روبوستا",
+        "30/70 Arabica Robusta",
+        "20/80 Arabica Robusta"
+      ],
+      "searchTerm": "قهوه میکس ۷۰ روبوستا",
+      "buyingTips": "برای کسانی است که قهوه تلخ، پرکافئین و پرکرما می‌خواهند؛ درصد روبوستا و خاستگاه آن (ویتنام، هند، اوگاندا) را بپرسید. رست مدیوم تا مدیوم-دارک برای اسپرسو و موکاپات."
+    },
+    {
+      "id": "espresso-blend-100-robusta",
+      "name": {
+        "fa": "ترکیب ۱۰۰٪ روبوستا (فول کافئین)",
+        "en": "100% Robusta house blend (full-caffeine)"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "espresso-blend",
+      "species": [
+        "robusta"
+      ],
+      "speciesShare": {
+        "robusta": 100
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [],
+      "flavorFamiliesCompleteness": "unknown",
+      "sensoryNotes": [],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "very-high",
+        "evidenceType": "vendor-claimed"
+      },
+      "availability": {
+        "status": "easy-access",
+        "accessModes": [
+          "physical-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 4 فروشنده، از جمله 3 فروشنده اصفهانی. روستینا، زیپان و تلنت (اصفهان)، کژوان. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "economical",
+        "asOf": "2026-11-27",
+        "confidence": 0.5,
+        "note": "Cheapest tier at Rostina, Zipan and Kazhvan."
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "rostina",
+        "zipan-coffee",
+        "kazhvan-coffee",
+        "talent-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Rostina shop",
+          "sourceUrl": "https://rostina.ir/shop/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'دانه قهوه روبوستا 100 درصد فول کافئین'."
+        },
+        {
+          "sourceName": "Zipan – درباره ما",
+          "sourceUrl": "https://zipan.ir/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'Robusta 100%' and 'Super Caffeine Mix'."
+        },
+        {
+          "sourceName": "Kazhvan home",
+          "sourceUrl": "https://kazhvancoffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "roast"
+          ],
+          "sourceNote": "'Full Caffeine (100% Robusta)', 'Heat 100% Robusta'; medium."
+        },
+        {
+          "sourceName": "Talent – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'ترکیب سیاه': 100% robusta."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.55,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "میکس ۱۰۰٪ روبوستا",
+        "میکس 100 روبوستا",
+        "میکس فول کافئین",
+        "فول کافئین",
+        "100% Robusta Blend"
+      ],
+      "searchTerm": "قهوه ۱۰۰ درصد روبوستا",
+      "buyingTips": "بیشترین کافئین و تلخی را دارد؛ بپرسید ترکیب از چه روبوستاهایی است (ویتنام، هند پی‌بی، اندونزی). برای اسپرسو و موکاپات رست مدیوم تا مدیوم-دارک بخواهید."
+    },
+    {
+      "id": "italian-commercial-blend-arabica-robusta",
+      "name": {
+        "fa": "ترکیب تجاری ایتالیایی عربیکا–روبوستا (سبک لاوازا/کیمبو/سگافردو)",
+        "en": "Italian commercial Arabica–Robusta blend (Lavazza/Kimbo/Segafredo style)"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "commercial-blend",
+      "species": [
+        "arabica",
+        "robusta"
+      ],
+      "speciesShare": {
+        "arabica": 60,
+        "robusta": 40
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "nutty",
+        "sweet-caramel",
+        "cocoa",
+        "spice"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "فندق",
+        "شکر قهوه‌ای",
+        "شکلات تلخ",
+        "ادویه‌ای تند"
+      ],
+      "sensory": {},
+      "recommendedMethods": [],
+      "recommendedMethodsEvidence": "unknown",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 5 فروشنده، بدون فروشنده اصفهانی. ایمالز، سه‌میم، دلونگی‌گروپ، جرمنی‌مد، دیجی‌کالا؛ موجودی لاوازا ناموجود. speciesShare نمونه لاوازا سوپر کرما است؛ کیمبو اینتنسو ۴۰/۶۰. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.3,
+        "note": "Kimbo 1 kg listing price well above Isfahan house blends per kg. Approximate."
+      },
+      "classification": {
+        "commercialType": "premium-commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "emalls",
+        "se-mim-coffee",
+        "digikala"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Emalls – Lavazza Super Crema 1 kg",
+          "sourceUrl": "https://emalls.ir/%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA_%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D9%84%D8%A7%D9%88%D8%A7%D8%B2%D8%A7-%D8%B3%D9%88%D9%BE%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7-Super-Crema-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DB%8C%DB%8C~id~3911634",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "roast"
+          ],
+          "sourceNote": "60% arabica / 40% robusta; 'مخلوط فندق و شکر قهوه ای'; medium; currently no seller has stock (ناموجود)."
+        },
+        {
+          "sourceName": "3mim – Kimbo Barista Intenso 1 kg",
+          "sourceUrl": "https://3mim1.com/products/view/22175/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%DA%A9%DB%8C%D9%85%D8%A8%D9%88-%D8%A8%D8%A7%D8%B1%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A7%DB%8C%D9%86%D8%AA%D9%86%D8%B3%D9%88-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes",
+            "roast"
+          ],
+          "sourceNote": "40% arabica / 60% robusta; medium; 'شکلات تلخ و ادویه ای تند'; caffeine زیاد; price shown as 0 (stock unclear)."
+        },
+        {
+          "sourceName": "3mim – Segafredo Caffè Crema Classico 1 kg",
+          "sourceUrl": "https://3mim1.com/products/view/22148/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%D8%B3%DA%AF%D8%A7%D9%81%D8%B1%D8%AF%D9%88-%DA%A9%D8%A7%D9%81%D9%87-%DA%A9%D8%B1%D9%85%D8%A7-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9%D9%88-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Balanced arabica/robusta blend."
+        },
+        {
+          "sourceName": "De'Longhi Group Iran – Lavazza Super Crema",
+          "sourceUrl": "https://delonghigroup.ir/product/lavazza-super-crema/",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Only page title readable."
+        },
+        {
+          "sourceName": "GermanyMode – Kimbo Espresso Bar Extra Cream 1 kg",
+          "sourceUrl": "https://germanymode.com/Product/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%DA%A9%DB%8C%D9%85%D8%A8%D9%88-%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7-Kimbo-Espresso-Bar-Extra-Cream-Bohnen-1kg",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened."
+        },
+        {
+          "sourceName": "Digikala coffee category",
+          "sourceUrl": "https://www.digikala.com/search/category-coffee/",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Lavazza named among brands."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.45,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "لاوازا",
+        "کیمبو",
+        "سگافردو",
+        "لاوازا سوپر کرما",
+        "Lavazza Super Crema",
+        "Kimbo",
+        "Segafredo"
+      ],
+      "searchTerm": "دانه قهوه لاوازا سوپر کرما",
+      "buyingTips": "تاریخ انقضا و تولید را روی بسته چک کنید چون این بسته‌ها وارداتی‌اند و ممکن است مدتی در انبار مانده باشند؛ درصد عربیکا/روبوستا روی بسته نوشته شده است."
+    },
+    {
+      "id": "italian-commercial-100-arabica",
+      "name": {
+        "fa": "ترکیب تجاری ایتالیایی ۱۰۰٪ عربیکا (سبک ایلی)",
+        "en": "Italian commercial 100% Arabica blend (illy style)"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "commercial-blend",
+      "species": [
+        "arabica"
+      ],
+      "speciesShare": {
+        "arabica": 100
+      },
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": null
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium",
+          "medium-dark",
+          "dark"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [
+        "nutty",
+        "sweet-caramel",
+        "floral",
+        "cocoa",
+        "grain-bread",
+        "citrus"
+      ],
+      "flavorFamiliesCompleteness": "partial",
+      "sensoryNotes": [
+        "بادام",
+        "عسل",
+        "شیرین و نرم",
+        "گلی",
+        "کارامل",
+        "نان تست",
+        "شکلات"
+      ],
+      "sensory": {},
+      "recommendedMethods": [
+        "espresso-semi"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": "medium",
+        "evidenceType": "general-reference"
+      },
+      "availability": {
+        "status": "limited",
+        "accessModes": [
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 3 فروشنده، بدون فروشنده اصفهانی. موراتوس، دیجی‌کالا (در حال تامین)، سه‌میم. ایلی همچنین تک‌خاستگاه‌های برزیل/گواتمالا/اتیوپی/هند/کلمبیا را به‌صورت دان دارد. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "expensive",
+        "asOf": "2026-11-27",
+        "confidence": 0.35,
+        "note": "illy 250 g price ~1.75x Sharan's single-origin 250 g starting prices."
+      },
+      "classification": {
+        "commercialType": "premium-commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "mooratoos",
+        "digikala",
+        "se-mim-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Mooratoos – illy products",
+          "sourceUrl": "https://mooratoos.ir/products/151/%D9%82%D9%87%D9%88%D9%87+%D8%A7%DB%8C%D9%84%DB%8C+illy",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "sensoryNotes"
+          ],
+          "sourceNote": "illy Classico / Intenso whole bean 250 g, in stock; 100% arabica ('9 نوع قهوه عربیکا'); brand notes 'بادام و عسل', 'شیرین و نرم', also floral, fruity, caramel, toast, chocolate."
+        },
+        {
+          "sourceName": "Digikala – illy brand",
+          "sourceUrl": "https://www.digikala.com/brand/illy/",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. illy Classico 250 g beans 'در حال تامین'."
+        },
+        {
+          "sourceName": "3mim – Kimbo Amalfi 1 kg",
+          "sourceUrl": "https://3mim1.com/products/view/23223/%D8%AF%D8%A7%D9%86%D9%87-%D9%82%D9%87%D9%88%D9%87-%DA%A9%DB%8C%D9%85%D8%A8%D9%88-%D8%A2%D9%85%D8%A7%D9%84%D9%81%DB%8C-%DB%8C%DA%A9-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85%DB%8C",
+          "sourceType": "vendor-product-page",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "roast",
+            "sensoryNotes"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. 100% arabica, medium-dark; chocolate, flowers, citrus."
+        },
+        {
+          "sourceName": "Wikipedia – Coffea canephora (robusta)",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_canephora",
+          "sourceType": "independent-article",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "caffeine"
+          ],
+          "sourceNote": "Fetched during research on 2026-11-27. Robusta ~2.7% caffeine vs arabica ~1.5%; more bitter, woody, lower acidity; used in Italian espresso blends for body and crema; nganda and conilon varieties."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.5,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "ایلی",
+        "ایلی کلاسیکو",
+        "illy Classico",
+        "illy"
+      ],
+      "searchTerm": "دانه قهوه ایلی",
+      "buyingTips": "تاریخ انقضا و نوع رست (کلاسیکو، اینتنسو) را روی قوطی چک کنید؛ قوطی‌های تحت فشار ماندگاری بیشتری دارند ولی بعد از باز شدن باید زود مصرف شوند."
+    },
+    {
+      "id": "turkish-coffee-ground",
+      "name": {
+        "fa": "قهوه ترک (پودر بسیار ریز)",
+        "en": "Turkish coffee (very fine ground blend)"
+      },
+      "brand": null,
+      "recordType": "blend",
+      "categoryGroup": "commercial-blend",
+      "species": [
+        "arabica",
+        "robusta"
+      ],
+      "origin": {
+        "country": null,
+        "region": null,
+        "district": null,
+        "farm": null,
+        "producer": null,
+        "washingStation": null,
+        "lot": null,
+        "altitudeMeters": null
+      },
+      "originComponents": [],
+      "variety": [],
+      "process": {
+        "id": null,
+        "detail": "Sold pre-ground; arabica share varies from 10% to 70% across brands."
+      },
+      "roast": {
+        "level": null,
+        "typicalLevels": [
+          "medium",
+          "dark"
+        ],
+        "vendorLabel": null
+      },
+      "forms": [
+        "roasted"
+      ],
+      "flavorFamilies": [],
+      "flavorFamiliesCompleteness": "unknown",
+      "sensoryNotes": [],
+      "sensory": {},
+      "recommendedMethods": [
+        "turkish"
+      ],
+      "recommendedMethodsEvidence": "vendor-claimed",
+      "servingFit": [],
+      "caffeine": {
+        "relative": null,
+        "evidenceType": "unknown"
+      },
+      "availability": {
+        "status": "easy-access",
+        "accessModes": [
+          "physical-isfahan",
+          "online-national"
+        ],
+        "region": [
+          "Iran"
+        ],
+        "lastChecked": "2026-11-27",
+        "note": "دیده‌شده در 5 فروشنده، از جمله 2 فروشنده اصفهانی. ملو، شاران و تلنت (اصفهان)، ست‌کافی، دانی‌در (خوش‌کالا). پودر است، نه دان. فهرست‌شدن به معنی موجودی فعلی نیست."
+      },
+      "valueLabel": {
+        "level": "unknown",
+        "asOf": null,
+        "confidence": 0,
+        "note": null
+      },
+      "classification": {
+        "commercialType": "commercial",
+        "certifications": []
+      },
+      "sellerIds": [
+        "melo-coffee",
+        "sharan-coffee",
+        "talent-coffee"
+      ],
+      "sourceRecords": [
+        {
+          "sourceName": "Melo – Turkish coffee category",
+          "sourceUrl": "https://www.melocoffee.com/product-category/melo-products/turkish-coffee/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability",
+            "roast"
+          ],
+          "sourceNote": "Medium and dark 250 g, ground very fine; blend ratios not stated."
+        },
+        {
+          "sourceName": "Sharan – product links",
+          "sourceUrl": "https://sharancoffee.com/product/%D9%82%D9%87%D9%88%D9%87-%DA%A9%D9%86%DB%8C%D8%A7-aa-%D8%B3%DB%8C%D9%86%DA%AF%D9%84-%D8%A7%D9%88%D8%B1%DB%8C%D8%AC%DB%8C%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'قهوه ترک شاران' listed."
+        },
+        {
+          "sourceName": "Talent – خرید قهوه در اصفهان",
+          "sourceUrl": "https://talentcoffee.ir/%D8%AE%D8%B1%DB%8C%D8%AF-%D9%82%D9%87%D9%88%D9%87-%D8%A8%D9%84%D9%86%D8%AF-%D9%88-%D8%A7%D8%B3%D9%BE%D8%B4%DB%8C%D8%A7%D9%84%DB%8C%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "'قهوه ترک' among powdered products."
+        },
+        {
+          "sourceName": "Set Coffee home",
+          "sourceUrl": "https://set-coffee.com/",
+          "sourceType": "vendor-site",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Special ground Turkish, 70% arabica, 250 g."
+        },
+        {
+          "sourceName": "Khoshkala – Turkish coffee",
+          "sourceUrl": "https://khoshkala.com/search/turk-coffee",
+          "sourceType": "marketplace-listing",
+          "accessedAt": "2026-11-27",
+          "supports": [
+            "availability"
+          ],
+          "sourceNote": "Seen only in a web-search result summary on 2026-11-27; page not opened. Danidor Turkish: 90% robusta / 10% arabica."
+        }
+      ],
+      "dataStatus": "vendor-basic",
+      "overallConfidence": 0.45,
+      "isReferenceOnly": false,
+      "createdAt": "2026-11-27",
+      "updatedAt": "2026-11-27",
+      "aliases": [
+        "قهوه ترک",
+        "پودر قهوه ترک",
+        "Turkish Coffee"
+      ],
+      "searchTerm": "قهوه ترک",
+      "buyingTips": "به‌صورت پودر بسیار ریز فروخته می‌شود؛ تاریخ آسیاب را بپرسید و اگر دانه می‌خرید، آسیاب «ترک» (ریزترین) را درخواست کنید."
+    }
+  ]
+}
